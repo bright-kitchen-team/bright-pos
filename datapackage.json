@@ -1,0 +1,351 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "bezorgkosten-nederland-2026-12-20",
+  "title": "Bezorgkosten en minimum bestelbedrag in Nederland op 20 december 2026",
+  "description": "Bright Kitchen vergeleek 13.443 openbare vermeldingen op Thuisbezorgd.nl op maximaal 950 meter van een meetpunt. De meting omvat winkels en virtuele merken. Tarieven kunnen per adres en tijdstip verschillen. Er is geen weging naar bestellingen. Servicekosten, actuele beschikbaarheid en afrekenprijzen zijn niet gemeten.",
+  "homepage": "https://brightkitchen.nl/pos/bezorgkosten-vergelijken/",
+  "keywords": [
+    "maaltijdbezorging",
+    "bezorgkosten",
+    "minimum bestelbedrag",
+    "Nederland"
+  ],
+  "sources": [
+    {
+      "title": "Bright Kitchen · bezorgkosten en minimum per plaats",
+      "path": "https://brightkitchen.nl/pos/bezorgkosten-vergelijken/bezorgkosten-per-plaats-2026-12-20.csv"
+    },
+    {
+      "title": "Bright Kitchen · aantallen per bestelbedrag",
+      "path": "https://brightkitchen.nl/pos/bezorgkosten-vergelijken/minimum-bestelbedrag-per-plaats-2026-12-20.csv"
+    },
+    {
+      "title": "Bright Kitchen · meetmethode",
+      "path": "https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#methode"
+    }
+  ],
+  "resources": [
+    {
+      "name": "plaatsen",
+      "title": "45 Nederlandse plaatsen",
+      "description": "Eén rij per plaats met ten minste 50 vermeldingen.",
+      "path": "data/plaatsen.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 6577,
+      "hash": "sha256:6800ef469802f46a1a4d3cea2054e7480e16066101042aaba0e614015718f95d",
+      "schema": {
+        "fields": [
+          {
+            "name": "peildatum",
+            "type": "date",
+            "description": "Lokale meetdatum in Nederland.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "gebied",
+            "type": "string",
+            "description": "Plaats van de aanbieder of de hele steekproef.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "vermeldingen",
+            "type": "integer",
+            "description": "Aantal afzonderlijke platformvermeldingen.",
+            "constraints": {
+              "required": true,
+              "minimum": 1
+            }
+          },
+          {
+            "name": "bezorgkosten_mediaan_cent",
+            "type": "integer",
+            "description": "Mediaan van de bezorgkosten in eurocenten.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "bezorgkosten_p25_cent",
+            "type": "integer",
+            "description": "25e percentiel van de bezorgkosten in eurocenten.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "bezorgkosten_p75_cent",
+            "type": "integer",
+            "description": "75e percentiel van de bezorgkosten in eurocenten.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "minimum_mediaan_cent",
+            "type": "integer",
+            "description": "Mediaan van het minimum bestelbedrag in eurocenten.",
+            "constraints": {
+              "required": true,
+              "minimum": 1
+            }
+          },
+          {
+            "name": "minimum_p25_cent",
+            "type": "integer",
+            "description": "25e percentiel van het minimum bestelbedrag in eurocenten.",
+            "constraints": {
+              "required": true,
+              "minimum": 1
+            }
+          },
+          {
+            "name": "minimum_p75_cent",
+            "type": "integer",
+            "description": "75e percentiel van het minimum bestelbedrag in eurocenten.",
+            "constraints": {
+              "required": true,
+              "minimum": 1
+            }
+          },
+          {
+            "name": "bezorgkosten_nul",
+            "type": "integer",
+            "description": "Aantal vermeldingen met € 0 bezorgkosten.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "minimum_tm_1000",
+            "type": "integer",
+            "description": "Aantal vermeldingen met een minimum van hoogstens 1000 eurocent. Dit is een cumulatief aantal.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "minimum_tm_1250",
+            "type": "integer",
+            "description": "Aantal vermeldingen met een minimum van hoogstens 1250 eurocent. Dit is een cumulatief aantal.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "minimum_tm_1500",
+            "type": "integer",
+            "description": "Aantal vermeldingen met een minimum van hoogstens 1500 eurocent. Dit is een cumulatief aantal.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "minimum_tm_2000",
+            "type": "integer",
+            "description": "Aantal vermeldingen met een minimum van hoogstens 2000 eurocent. Dit is een cumulatief aantal.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "minimum_tm_2500",
+            "type": "integer",
+            "description": "Aantal vermeldingen met een minimum van hoogstens 2500 eurocent. Dit is een cumulatief aantal.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "bron",
+            "type": "string",
+            "description": "Link naar de vergelijking en methode op brightkitchen.nl.",
+            "constraints": {
+              "required": true
+            },
+            "format": "uri"
+          }
+        ],
+        "primaryKey": [
+          "peildatum",
+          "gebied"
+        ]
+      }
+    },
+    {
+      "name": "steekproef",
+      "title": "Hele steekproef",
+      "description": "Alle vermeldingen, ook uit plaatsen met minder dan 50 metingen. Niet optellen bij de plaatsregels.",
+      "path": "data/steekproef.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 403,
+      "hash": "sha256:7f2381fc9923dab95e1badd3306a6e0c4fb13a82282b01c266b7f2340dbecf4f",
+      "schema": {
+        "fields": [
+          {
+            "name": "peildatum",
+            "type": "date",
+            "description": "Lokale meetdatum in Nederland.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "gebied",
+            "type": "string",
+            "description": "Plaats van de aanbieder of de hele steekproef.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "vermeldingen",
+            "type": "integer",
+            "description": "Aantal afzonderlijke platformvermeldingen.",
+            "constraints": {
+              "required": true,
+              "minimum": 1
+            }
+          },
+          {
+            "name": "bezorgkosten_mediaan_cent",
+            "type": "integer",
+            "description": "Mediaan van de bezorgkosten in eurocenten.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "bezorgkosten_p25_cent",
+            "type": "integer",
+            "description": "25e percentiel van de bezorgkosten in eurocenten.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "bezorgkosten_p75_cent",
+            "type": "integer",
+            "description": "75e percentiel van de bezorgkosten in eurocenten.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "minimum_mediaan_cent",
+            "type": "integer",
+            "description": "Mediaan van het minimum bestelbedrag in eurocenten.",
+            "constraints": {
+              "required": true,
+              "minimum": 1
+            }
+          },
+          {
+            "name": "minimum_p25_cent",
+            "type": "integer",
+            "description": "25e percentiel van het minimum bestelbedrag in eurocenten.",
+            "constraints": {
+              "required": true,
+              "minimum": 1
+            }
+          },
+          {
+            "name": "minimum_p75_cent",
+            "type": "integer",
+            "description": "75e percentiel van het minimum bestelbedrag in eurocenten.",
+            "constraints": {
+              "required": true,
+              "minimum": 1
+            }
+          },
+          {
+            "name": "bezorgkosten_nul",
+            "type": "integer",
+            "description": "Aantal vermeldingen met € 0 bezorgkosten.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "minimum_tm_1000",
+            "type": "integer",
+            "description": "Aantal vermeldingen met een minimum van hoogstens 1000 eurocent. Dit is een cumulatief aantal.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "minimum_tm_1250",
+            "type": "integer",
+            "description": "Aantal vermeldingen met een minimum van hoogstens 1250 eurocent. Dit is een cumulatief aantal.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "minimum_tm_1500",
+            "type": "integer",
+            "description": "Aantal vermeldingen met een minimum van hoogstens 1500 eurocent. Dit is een cumulatief aantal.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "minimum_tm_2000",
+            "type": "integer",
+            "description": "Aantal vermeldingen met een minimum van hoogstens 2000 eurocent. Dit is een cumulatief aantal.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "minimum_tm_2500",
+            "type": "integer",
+            "description": "Aantal vermeldingen met een minimum van hoogstens 2500 eurocent. Dit is een cumulatief aantal.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "bron",
+            "type": "string",
+            "description": "Link naar de vergelijking en methode op brightkitchen.nl.",
+            "constraints": {
+              "required": true
+            },
+            "format": "uri"
+          }
+        ],
+        "primaryKey": [
+          "peildatum",
+          "gebied"
+        ]
+      }
+    }
+  ]
+}

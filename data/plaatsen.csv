@@ -1,0 +1,46 @@
+peildatum,gebied,vermeldingen,bezorgkosten_mediaan_cent,bezorgkosten_p25_cent,bezorgkosten_p75_cent,minimum_mediaan_cent,minimum_p25_cent,minimum_p75_cent,bezorgkosten_nul,minimum_tm_1000,minimum_tm_1250,minimum_tm_1500,minimum_tm_2000,minimum_tm_2500,bron
+2026-12-20,Alkmaar,106,179,0,200,1199,1000,1500,39,50,63,83,99,105,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-alkmaar
+2026-12-20,Almelo,56,275,0,300,1475,1000,1650,14,22,24,40,52,56,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-almelo
+2026-12-20,Almere,267,150,0,249,1095,1000,1500,108,128,148,207,248,261,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-almere
+2026-12-20,Alphen aan den Rijn,65,150,0,250,1350,1000,1500,27,21,31,50,64,65,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-alphen-aan-den-rijn
+2026-12-20,Amersfoort,153,179,0,250,1295,1000,1500,53,60,75,123,144,151,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-amersfoort
+2026-12-20,Amstelveen,101,149,0,229,1000,1000,1500,30,52,57,79,92,97,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-amstelveen
+2026-12-20,Amsterdam,1670,149,149,229,1000,1000,1000,251,1275,1339,1509,1622,1656,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-amsterdam
+2026-12-20,Apeldoorn,128,179,0,250,1250,1000,1500,47,43,67,101,120,126,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-apeldoorn
+2026-12-20,Arnhem,170,213,99,275,1000,1000,1500,40,92,111,135,164,167,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-arnhem
+2026-12-20,Breda,188,195,0,250,1200,1000,1500,47,88,106,153,171,180,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-breda
+2026-12-20,Delft,139,179,0,249,1000,1000,1499,47,85,100,124,136,139,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-delft
+2026-12-20,Den Bosch,142,179,0,249,1000,1000,1500,45,72,83,118,135,140,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-den-bosch
+2026-12-20,Den Haag,785,179,179,249,1000,1000,1500,157,515,560,677,749,776,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-den-haag
+2026-12-20,Deventer,100,99,0,179,1299,1000,1500,48,32,49,89,100,100,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-deventer
+2026-12-20,Dordrecht,97,179,0,249,1199,1000,1500,36,46,55,77,91,96,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-dordrecht
+2026-12-20,Ede,55,179,0,250,1400,1000,1500,22,17,24,43,52,54,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-ede
+2026-12-20,Eindhoven,346,179,0,249,1000,1000,1500,89,209,228,282,334,343,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-eindhoven
+2026-12-20,Enschede,178,179,0,200,1000,1000,1500,71,101,119,160,173,178,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-enschede
+2026-12-20,Gouda,63,149,0,250,1400,1000,1500,30,22,30,54,59,60,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-gouda
+2026-12-20,Groningen,295,149,0,229,1000,1000,1250,91,192,233,281,293,295,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-groningen
+2026-12-20,Haarlem,202,179,0,249,1000,1000,1500,79,119,137,178,194,201,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-haarlem
+2026-12-20,Heerlen,65,179,149,250,1250,1000,1500,16,28,33,52,63,65,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-heerlen
+2026-12-20,Helmond,57,199,0,300,1095,1000,1500,18,28,40,47,53,57,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-helmond
+2026-12-20,Hengelo,78,150,0,250,1500,1000,1500,35,21,34,59,74,77,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-hengelo
+2026-12-20,Hilversum,137,179,0,249,1195,1000,1500,52,61,78,109,130,133,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-hilversum
+2026-12-20,Hoofddorp,76,165,0,249,1500,1000,1999,33,23,26,48,68,72,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-hoofddorp
+2026-12-20,IJmuiden,50,250,0,250,1250,1000,1500,18,21,26,44,49,50,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-ijmuiden
+2026-12-20,Leeuwarden,139,100,0,249,1000,1000,1300,65,78,103,126,137,138,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-leeuwarden
+2026-12-20,Leiden,203,179,0,200,1000,1000,1250,84,131,159,185,198,202,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-leiden
+2026-12-20,Lelystad,87,0,0,250,1300,1000,1500,52,29,43,75,83,85,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-lelystad
+2026-12-20,Maastricht,158,179,150,249,1000,1000,1500,35,108,115,132,148,156,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-maastricht
+2026-12-20,Nieuwegein,92,197,0,250,1500,1000,1600,39,33,39,67,86,90,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-nieuwegein
+2026-12-20,Nijmegen,161,179,0,249,1000,1000,1500,42,91,114,142,157,160,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-nijmegen
+2026-12-20,Purmerend,71,0,0,300,1500,1300,1750,36,12,15,47,64,70,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-purmerend
+2026-12-20,Roosendaal,58,250,0,250,1250,1250,1500,23,10,30,50,55,57,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-roosendaal
+2026-12-20,Rotterdam,906,179,150,249,1000,1000,1250,186,621,682,810,876,894,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-rotterdam
+2026-12-20,Schiedam,73,179,0,200,1000,1000,1500,27,40,49,60,69,71,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-schiedam
+2026-12-20,Spijkenisse,57,0,0,249,1250,1095,1500,30,14,31,45,54,57,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-spijkenisse
+2026-12-20,Tilburg,260,179,0,250,1199,1000,1500,78,127,147,213,246,253,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-tilburg
+2026-12-20,Utrecht,476,179,100,200,1000,1000,1295,118,329,354,424,462,470,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-utrecht
+2026-12-20,Venlo,71,179,99,250,1095,1000,1500,15,34,40,61,70,71,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-venlo
+2026-12-20,Vlaardingen,56,179,99,249,1000,995,1500,13,34,39,50,55,55,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-vlaardingen
+2026-12-20,Zaandam,86,179,0,249,1000,1000,1250,26,52,66,74,82,84,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-zaandam
+2026-12-20,Zoetermeer,110,179,0,250,1250,1000,1500,42,40,59,91,105,108,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-zoetermeer
+2026-12-20,Zwolle,112,179,0,249,1000,1000,1500,37,58,66,96,106,110,https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-zwolle
