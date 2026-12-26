@@ -1,17 +1,116 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bright POS · Restaurant orders in Chrome</title>
-<meta name="description" content="Follow restaurant orders from counter to kitchen to pickup with Bright POS, a free Chrome extension by Bright Kitchen.">
-<style>
-*{box-sizing:border-box}body{margin:0;background:#f7f6ef;color:#14382b;font:18px/1.5 system-ui}main{max-width:1080px;margin:auto;padding:5vw}header{font-weight:800;border-bottom:1px solid #becac1;padding-bottom:24px}h1{font-size:clamp(44px,7vw,86px);line-height:1;letter-spacing:-.055em;margin:70px 0 24px}p{max-width:610px}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:16px;margin:48px 0}article{padding:24px;border-radius:20px;background:white}article:first-child{background:#ffdf92}article:last-child{background:#c2edca}h2{font-size:23px;margin:12px 0}a{color:inherit;display:inline-block;margin:8px 18px 8px 0}a:first-of-type{background:#14382b;color:white;padding:14px 22px;text-decoration:none;border-radius:34px}
-</style>
-<main><header>Bright Kitchen &nbsp; / &nbsp; Bright POS</header>
-<h1>From the counter<br>to the kitchen in Chrome.</h1>
-<p>Bright POS is a free Chrome extension for restaurant teams. Track orders, pause sold-out dishes and coordinate deliveries from the side panel.</p>
-<a href="https://brightkitchen.nl/pos/">Explore Bright POS ↗</a>
-<a href="https://chromewebstore.google.com/detail/bright-pos/pfpclfcaaaleehfoadmhppimojjphagc">View in Chrome Web Store</a>
-<section aria-label="Example order">
-<article>01 · Counter<h2>Take the order</h2>Enter a pickup order at the counter. The kitchen can see it alongside incoming delivery orders.</article>
-<article>02 · Kitchen<h2>Check the details</h2>Open the ticket to check the items and update its status as the team prepares the food.</article>
-<article>03 · Handoff<h2>Mark it done</h2>Check whether the order is for pickup or delivery and close the ticket after handoff.</article>
-</section></main></html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checklist voor je eerste bezorgdienst | Bright POS</title>
+  <meta name="description" content="Controleer je menu, keukenbon en bezorggebied vóór je eerste bezorgdienst. Gebruik de gratis checklist, rekenhulpen en kassademo van Bright Kitchen.">
+  <link rel="canonical" href="https://bright-kitchen-team.github.io/bright-pos/">
+  <meta property="og:url" content="https://bright-kitchen-team.github.io/bright-pos/">
+  <meta property="og:title" content="Eerste bezorgdienst? Loop de checklist door met je team">
+  <meta property="og:description" content="Een gratis werkblad met vijf controles voor Nederlandse bezorgrestaurants.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nl_NL">
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;background:#f8fafc;color:#142138;font:18px/1.6 system-ui,sans-serif}
+    main,header,footer{margin:auto;max-width:1080px;padding-inline:clamp(20px,4vw,48px)}
+    header,footer{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-block:18px;font-size:16px}
+    header{border-bottom:1px solid #cbd5e1}
+    header b{font-size:24px;letter-spacing:-.05em}
+    header span,.meta{color:#006d94}
+    nav{display:flex;gap:12px 24px;flex-wrap:wrap}
+    a{color:#036789;font-weight:650;text-underline-offset:.2em}
+    a:hover{text-decoration-thickness:2px}
+    :focus-visible{outline:3px solid #0284c7;outline-offset:4px}
+    h1,h2,h3{letter-spacing:-.035em;line-height:1.08;margin:0}
+    h1{font-size:clamp(2.4rem,6.6vw,4.7rem);text-wrap:balance;max-width:20ch;margin:12px 0 22px}
+    h2{font-size:clamp(1.7rem,3.8vw,2.4rem)}
+    h3{font-size:1.3rem}
+    p{margin:12px 0 18px;max-width:65ch}
+    .meta{font-weight:750;text-transform:uppercase;letter-spacing:.08em;font-size:14px}
+    .intro{padding-block:clamp(30px,5vw,64px)}
+    .cta{display:inline-flex;align-items:center;justify-content:center;text-align:center;padding:12px 20px;min-height:48px;color:#0f172a;background:#38bdf8;border-radius:10px;text-decoration:none}
+    .cta:hover{background:#7dd3fc}
+    .check{background:white;border:1px solid #dfe7ef;padding:clamp(16px,3vw,32px);border-radius:16px}
+    .steps{padding:0;list-style:none;margin:0}
+    li{border-top:1px solid #dbe4ed;padding:20px 0;display:grid;grid-template-columns:48px 1fr;gap:4px}
+    label{display:flex;cursor:pointer;align-items:baseline;gap:14px;font-weight:760;line-height:1.25;font-size:21px}
+    input{accent-color:#036789;flex:none;width:24px;height:24px;transform:translateY(4px);margin:0}
+    .n{color:#006d94;font-weight:800;font-variant-numeric:tabular-nums;padding-top:1px}
+    li p,li a{margin-left:38px}
+    li a{display:inline-block}
+    .check small{font-size:15px;color:#425368}
+    .follow{padding-block:48px}
+    .grid{margin-top:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:18px}
+    .grid article{border:1px solid #cbd5e1;background:white;border-radius:12px;padding:22px}
+    .en{background:#0f172a;color:#fff;padding:clamp(22px,5vw,44px);border-radius:16px}
+    .en a{color:#7dd3fc}
+    footer{padding-block:30px}
+    @media(max-width:590px){body{font-size:17px}.check{padding:18px 0;background:transparent;border-inline:0;border-radius:0}li{grid-template-columns:30px 1fr}li p,li a{margin-left:0}label{gap:9px;font-size:19px}}
+    @media print{
+      body{color:#111;background:white;font-size:11pt}nav,.intro nav,.en,footer,.follow,.check small{display:none}
+      main,header,.intro,.check{padding:0}h1{font-size:22pt;max-width:none}h2{font-size:16pt}label{font-size:12pt}li{break-inside:avoid;padding:10px 0}
+      a{font-size:10pt}p{margin:6px 0;max-width:none}input{width:16px;height:16px}
+      .check{border:0}.check h2{margin-top:14px}.check::after{content:"Gratis tools en de kassademo vind je op brightkitchen.nl/pos/tools/";display:block;margin-top:1em}
+    }
+  </style>
+</head>
+<body>
+  <header><b>Bright <span>POS</span></b><nav aria-label="Navigatie"><a href="#checklist">Checklist</a><a href="#english" lang="en">English</a></nav></header>
+  <main>
+    <section class="intro">
+      <div class="meta">Werkblad voor bezorgrestaurants</div>
+      <h1>Klaar voor de eerste bezorgdienst?</h1>
+      <p>Kies één gerecht met een extra optie, zoals een pizza met extra kaas. Volg diezelfde bestelling van menukaart tot voordeur. Vink met je team de vijf controles af of print deze pagina.</p>
+      <nav aria-label="Aan de slag"><a class="cta" href="https://brightkitchen.nl/pos/#demo">Probeer de kassademo</a><a href="https://brightkitchen.nl/pos/">Bekijk Bright POS</a></nav>
+    </section>
+    <section class="check" id="checklist">
+      <h2>Vijf controles vóór je opent</h2>
+      <p>Gebruik voorbeeldorders. Spreek af wie een probleem oplost voordat de eerste gast bestelt.</p>
+      <ol class="steps">
+        <li><span class="n" aria-hidden="true">01</span><div>
+          <label><input type="checkbox">Klopt de prijs met de extra optie?</label>
+          <p>Tel de verpakking, extra ingrediënten en kosten van het verkoopkanaal mee. Controleer of de toeslag ook in het winkelmandje verschijnt.</p>
+          <a href="https://brightkitchen.nl/pos/menuprijs-berekenen/">Bereken je menuprijs</a>
+        </div></li>
+        <li><span class="n" aria-hidden="true">02</span><div>
+          <label><input type="checkbox">Kan de keuken de bon in één keer lezen?</label>
+          <p>Maak een proefbon met twee dezelfde gerechten, waarvan één met extra kaas. Laat een collega zonder uitleg aanwijzen bij welk gerecht de extra kaas hoort.</p>
+          <a href="https://brightkitchen.nl/pos/keukenbon-maken/">Maak een proefbon op 58 of 80 mm</a>
+        </div></li>
+        <li><span class="n" aria-hidden="true">03</span><div>
+          <label><input type="checkbox">Is de buitenste postcode haalbaar?</label>
+          <p>Trek de bereidingstijd en een buffer af van de beloofde bezorgtijd. Controleer de route naar het verste adres tijdens de spits.</p>
+          <a href="https://brightkitchen.nl/pos/bezorgradius-berekenen/">Bereken je bezorgradius</a>
+        </div></li>
+        <li><span class="n" aria-hidden="true">04</span><div>
+          <label><input type="checkbox">Opent de QR-code de juiste menukaart?</label>
+          <p>Scan de afdruk met twee telefoons. Controleer de vestiging, de prijzen en de openingstijden en kies het testgerecht. Stop vóór de betaling.</p>
+          <a href="https://brightkitchen.nl/pos/qr-code-menukaart/">Maak je eigen QR-code</a>
+        </div></li>
+        <li><span class="n" aria-hidden="true">05</span><div>
+          <label><input type="checkbox">Weet iedereen wie de tas meegeeft?</label>
+          <p>Laat één collega het ordernummer, de opties en het aantal tassen controleren. Spreek af wie een vertraagde bestelling opvolgt en wie de order afrondt.</p>
+          <a href="https://brightkitchen.nl/help/bestellingen-verwerken/">Bekijk de stappen in Bright POS</a>
+        </div></li>
+      </ol>
+      <small>De vinkjes staan alleen op deze pagina. Er is geen account nodig voor deze checklist.</small>
+    </section>
+    <section class="follow">
+      <h2>Na je eerste week</h2>
+      <div class="grid">
+        <article><h3>Controleer je kosten</h3><p>Bekijk de bedragen op je Thuisbezorgd-factuur. Het eerste overzicht is gratis. Voor downloads heb je een Bright POS-account nodig.</p><a href="https://brightkitchen.nl/pos/thuisbezorgd-factuur-naar-excel/">Bekijk je weekfactuur</a></article>
+        <article><h3>Vergelijk je markt</h3><p>Ontdek welke prijzen en acties zichtbaar zijn bij restaurants in de buurt. Bekijk eerst het voorbeeld uit Roermond.</p><a href="https://brightkitchen.nl/rapport/">Bekijk het gratis rapport</a></article>
+        <article><h3>Ruimte in de keuken?</h3><p>Vul je vrije keukenminuten en kosten in. Bekijk hoeveel extra orders je aankunt en wat er overblijft per maand.</p><a href="https://brightkitchen.nl/pos/bezorgmerk-berekenen/">Reken een bezorgmerk door</a></article>
+      </div>
+    </section>
+    <section class="en" id="english" lang="en">
+      <h2>From the counter to the kitchen in Chrome</h2>
+      <p>Bright POS helps restaurant teams manage orders, pause sold-out dishes and coordinate deliveries. The core checkout is free. Hardware, payment processing and optional services can cost extra.</p>
+      <nav aria-label="Bright POS"><a href="https://brightkitchen.nl/pos/">Explore Bright POS in Dutch</a><a href="https://chromewebstore.google.com/detail/bright-pos/pfpclfcaaaleehfoadmhppimojjphagc">View in Chrome Web Store</a></nav>
+    </section>
+  </main>
+  <footer><span>Bright Kitchen</span><nav aria-label="Meer informatie"><a href="https://brightkitchen.nl/pos/tools/">Alle gratis tools</a><a href="https://brightkitchen.nl/">Over de bezorgmerken</a></nav></footer>
+</body>
+</html>
