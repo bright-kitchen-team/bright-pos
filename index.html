@@ -43,7 +43,8 @@
     .check small{font-size:15px;color:#425368}
     .follow{padding-block:48px}
     .grid{margin-top:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:18px}
-    .grid article{border:1px solid #cbd5e1;background:white;border-radius:12px;padding:22px}
+    .grid article{display:flex;flex-direction:column;border:1px solid #cbd5e1;background:white;border-radius:12px;padding:22px}
+    .grid article>a{margin-top:auto;min-height:44px;display:flex;align-items:center}
     .en{background:#0f172a;color:#fff;padding:clamp(22px,5vw,44px);border-radius:16px}
     .en a{color:#7dd3fc}
     footer{padding-block:30px}
@@ -101,7 +102,7 @@
       <h2>Na je eerste week</h2>
       <div class="grid">
         <article><h3>Controleer je kosten</h3><p>Bekijk de bedragen op je Thuisbezorgd-factuur. Het eerste overzicht is gratis. Voor downloads heb je een Bright POS-account nodig.</p><a href="https://brightkitchen.nl/pos/thuisbezorgd-factuur-naar-excel/">Bekijk je weekfactuur</a></article>
-        <article><h3>Vergelijk je markt</h3><p><a href="https://brightkitchen.nl/pos/bezorgkosten-vergelijken/">Vergelijk bezorgkosten in 45 plaatsen</a> en bekijk welke prijzen en acties je buren tonen.</p><a href="https://brightkitchen.nl/rapport/">Bekijk het gratis rapport</a></article>
+        <article><h3>Is één gerecht genoeg?</h3><p>Pak een veelbesteld gerecht. Haalt een gast daarmee je bestelminimum? <a href="https://brightkitchen.nl/pos/bezorgkosten-vergelijken/">Vergelijk je tarieven</a> met de cijfers voor jouw plaats.</p><a href="https://brightkitchen.nl/rapport/#bezorgcijfers">Kies je plaats en download de cijfers (pdf)</a></article>
         <article><h3>Ruimte in de keuken?</h3><p>Vul je vrije keukenminuten en kosten in. Bekijk hoeveel extra orders je aankunt en wat er overblijft per maand.</p><a href="https://brightkitchen.nl/pos/bezorgmerk-berekenen/">Reken een bezorgmerk door</a></article>
       </div>
     </section>

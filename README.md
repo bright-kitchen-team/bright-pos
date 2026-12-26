@@ -18,6 +18,12 @@ Bij **€ 12,50** aan eten en drinken haal je bij 7.927 vermeldingen het bestelm
 
 Stel dat een gast in [Rotterdam](https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#plaats-rotterdam) één gerecht van € 12,50 wil bestellen. Bij 128 van de 906 vermeldingen valt het bestelminimum tussen € 12,50 (exclusief) en € 15 (inclusief). Met bijvoorbeeld een bijgerecht van € 2,50 haalt die gast daar ook het minimum. Of een specifieke aanbieder daadwerkelijk bij de gast bezorgt, hangt af van adres en tijdstip.
 
+## Leg de cijfers naast je menukaart
+
+[Kies een van de 45 plaatsen en download één A4](https://brightkitchen.nl/rapport/#bezorgcijfers). Je ziet per plaats de bezorgkosten, het bestelminimum en de aantallen bij vijf bestelbedragen. Je hebt geen account nodig.
+
+Pak een gerecht dat je vaak los verkoopt. Ligt de prijs onder jouw minimum? Bereken wat een gast minstens moet bijbestellen en bekijk of je een passend bijgerecht voor dat bedrag aanbiedt. Bij een hoofdgerecht van € 12,50 en een minimum van € 15 is het verschil € 2,50. Bezorgkosten tellen hierbij niet mee.
+
 ## De bestanden gebruiken
 
 | Bestand | Inhoud |
