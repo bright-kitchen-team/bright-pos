@@ -89,11 +89,15 @@ De plaats is die van de aanbieder. Eén keuken kan meerdere merken aanbieden en 
 **Bron**  
 Bright Kitchen, [Bezorgkosten en minimum bestelbedrag in Nederland, 20 december 2026](https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#methode). Vermeld bij het delen ook de peildatum, het gebied en het aantal vermeldingen.
 
-## Hoeveel moet ik vóór mijn volgende dienst inkopen?
+## Eén boodschappenlijst, drie winkelwagens
 
-Voor 6 kg mozzarella met 1,5 kg op voorraad heb je nog 4,5 kg nodig. Bij 2,5 kg per zak koop je twee zakken. Na levering ligt er 6,5 kg in de koeling. Controleer de juiste verpakking altijd op de bestelsite van je leverancier.
+[Probeer Inkopen in Bright POS](https://brightkitchen.nl/pos/inkooplijst-maken/). Kies op één scherm je aantallen voor QSTA, Bay Leaf en TakeAware. Verander de leverancier van één product en de winkelwagens veranderen direct mee. De gratis demo werkt zonder account en plaatst geen bestellingen.
 
-[Reken het zelf uit met dit pizzeriavoorbeeld](https://brightkitchen.nl/pos/inkooplijst-maken/#pizza) of gebruik een van de bewerkbare [voorbeeldlijsten en de uitleg van het bestandsformaat](inkoop/). De bestanden bevatten fictieve voorraad, los van het onderzoek naar bezorgkosten.
+[![Besteldemo van Bright POS met drie aparte winkelwagens](inkoop/bright-pos-bestelscherm.png)](https://brightkitchen.nl/pos/inkooplijst-maken/)
+
+Kies ‘Inkoop instellen’ voor de aanmelding van je restaurant. In de testversie van de POS kun je voor ondersteunde leveranciers producten koppelen en hun winkelwagens vullen. Je controleert de leverdatum en bevestigt in elke webshop.
+
+[Hoe werkt Inkopen en hoe begin je met je eigen lijst?](inkoop/)
 
 ## Zelf een bezorgdienst opzetten
 

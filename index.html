@@ -26,6 +26,10 @@
     nav{display:flex;gap:12px 24px;flex-wrap:wrap}
     a{color:#036789;font-weight:650;text-underline-offset:.2em}
     a:hover{text-decoration-thickness:2px}
+    .order-demo{display:block;padding:clamp(5px,1.5vw,16px);background:white;border-radius:12px;margin:20px auto}
+    .order-demo img{display:block;width:100%;height:auto}
+    #voorraad details{border-top:1px solid #ccdce8;margin-top:22px}
+    #voorraad summary{font-weight:720;cursor:pointer;padding:14px 0;color:#035577}
     :focus-visible{outline:3px solid #0284c7;outline-offset:4px}
     h1,h2,h3{letter-spacing:-.035em;line-height:1.08;margin:0}
     h1{font-size:clamp(2.4rem,6.6vw,4.7rem);text-wrap:balance;max-width:20ch;margin:12px 0 22px}
@@ -80,7 +84,7 @@
   </style>
 </head>
 <body>
-  <header><b>Bright <span>POS</span></b><nav aria-label="Navigatie"><a href="#checklist">Checklist</a><a href="#winkelmand">Bestelbedrag</a><a href="#voorraad">Inkoop</a><a href="#english" lang="en">English</a></nav></header>
+  <header><b>Bright <span>POS</span></b><nav aria-label="Navigatie"><a href="#checklist">Checklist</a><a href="#winkelmand">Bestelbedrag</a><a href="#voorraad">Inkopen</a><a href="#english" lang="en">English</a></nav></header>
   <main>
     <section class="intro">
       <div class="meta">Werkblad voor bezorgrestaurants</div>
@@ -153,17 +157,18 @@
       </aside>
     </section>
     <section class="basket" id="voorraad" aria-labelledby="genoeg">
-      <div class="meta">Voor de volgende dienst</div>
-      <h2 id="genoeg">Hoeveel mozzarella moet je inkopen?</h2>
-      <p>Je wilt 6 kg mozzarella klaar hebben. Er ligt nog 1,5 kg in de koeling en je leverancier verkoopt zakken van 2,5 kg. Je komt 4,5 kg tekort. Met twee zakken heb je straks 6,5 kg, een halve kilo boven je doel.</p>
-      <p><a class="cta" href="https://brightkitchen.nl/pos/inkooplijst-maken/#pizza">Probeer dit in de gratis inkooplijst</a></p>
-      <p>Tel per bewaarplek en controleer daarna de bestellijst per leverancier. Je kunt je eigen artikelen gebruiken en de lijst de volgende dienst opnieuw openen. Je bestelt zelf bij de leverancier.</p>
-      <aside aria-label="Telvoorbeelden downloaden">
-        <h3>Liever eerst tellen in Excel?</h3>
-        <p>Open een voorbeeld en vervang ‘In huis’ en ‘Nodig’ door je eigen aantallen. Bewaar de CSV met puntkomma’s en open hem in de tool. Die berekent je nieuwe advies.</p>
+      <div class="meta">Inkopen in Bright POS</div>
+      <h2 id="genoeg">Al je leveranciers. Eén bestelscherm.</h2>
+      <p>Friet en burgers bij QSTA, cheddar bij Bay Leaf en bakjes bij TakeAware. Kies op één boodschappenlijst hoeveel verpakkingen je nodig hebt. Bekijk hoe Bright POS de artikelen over de drie winkelwagens verdeelt.</p>
+      <a class="order-demo" href="https://brightkitchen.nl/pos/inkooplijst-maken/"><img width="1100" height="511" loading="lazy" src="inkoop/bright-pos-bestelscherm.png" alt="Probeer het bestelscherm van Bright POS met vier producten, zes verpakkingen en drie winkelwagens"></a>
+      <p><a class="cta" href="https://brightkitchen.nl/pos/inkooplijst-maken/">Probeer Inkopen in Bright POS</a></p>
+      <p>Kies in de demo ‘Inkoop instellen’ om met je restaurant verder te gaan. In de testversie van de POS kun je bij ondersteunde webshops de winkelwagens bijwerken. Je controleert de prijzen en bezorgdag en bevestigt bij elke leverancier.</p>
+      <small>Gratis oefenen met voorbeeldproducten en fictieve verpakkingen. De demo plaatst geen bestellingen.</small>
+      <details>
+        <summary>Eigen voorraad als uitgangspunt gebruiken</summary>
+        <p>Open in het bestelscherm ‘Voorraad tellen of je eigen inkooplijst openen’. Met ‘Lijst openen’ kun je een van deze voorbeelden aanpassen. Controleer de verpakking en het assortiment bij de leverancier.</p>
         <nav aria-label="CSV-voorbeelden"><a href="inkoop/Snackbar.csv" download>Snackbar (CSV)</a><a href="inkoop/Pizzeria.csv" download>Pizzeria (CSV)</a><a href="inkoop/Lunchroom.csv" download>Lunchroom (CSV)</a></nav>
-        <small>De artikelen, leveranciers en verpakkingen zijn voorbeelden. Controleer je actuele assortiment en het aantal stuks of kilo’s per verpakking.</small>
-      </aside>
+      </details>
     </section>
     <section class="follow">
       <h2>Na je eerste week</h2>

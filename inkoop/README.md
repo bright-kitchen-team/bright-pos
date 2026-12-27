@@ -1,12 +1,30 @@
-# Je eigen inkooplijst per leverancier
+# Inkopen in Bright POS
 
-[Maak een gratis inkooplijst](https://brightkitchen.nl/pos/inkooplijst-maken/) of kies hieronder je werkwijze. Voor de telling is geen login nodig. De voorbeelden bevatten fictieve aantallen. Het zijn geen aanbiedingen van de genoemde leveranciers.
+[Open de gratis besteldemo](https://brightkitchen.nl/pos/inkooplijst-maken/) en kies je aantallen met + en −. Je ziet één boodschappenlijst en per leverancier een aparte winkelwagen. Je kunt meteen oefenen zonder account of installatie.
 
-| Keuken | Direct openen | Op papier | In Excel | In de tool |
-| --- | --- | --- | --- | --- |
-| Snackbar | [Voorbeeld](https://brightkitchen.nl/pos/inkooplijst-maken/#snackbar) | [Telblad](https://brightkitchen.nl/pos/inkooplijst-maken/telblad-snackbar.pdf) | [CSV](Snackbar.csv) | [JSON](Snackbar.json) |
-| Pizzeria | [Voorbeeld](https://brightkitchen.nl/pos/inkooplijst-maken/#pizza) | [Telblad](https://brightkitchen.nl/pos/inkooplijst-maken/telblad-pizzeria.pdf) | [CSV](Pizzeria.csv) | [JSON](Pizzeria.json) |
-| Lunchroom | [Voorbeeld](https://brightkitchen.nl/pos/inkooplijst-maken/#lunch) | [Telblad](https://brightkitchen.nl/pos/inkooplijst-maken/telblad-lunchroom.pdf) | [CSV](Lunchroom.csv) | [JSON](Lunchroom.json) |
+[![Je boodschappenlijst en de winkelwagens van QSTA, Bay Leaf en TakeAware](bright-pos-bestelscherm.png)](https://brightkitchen.nl/pos/inkooplijst-maken/)
+
+## Probeer dit in een halve minuut
+
+1. Voeg één doos friet toe. Bij QSTA gaat de teller van drie naar vier dozen. De andere winkelwagens blijven gelijk.
+2. Haal het pak cheddar weg. De winkelwagen van Bay Leaf verdwijnt uit de demo. Je ziet nu zes verpakkingen bij twee leveranciers.
+3. Kies ‘Bekijk winkelwagens’. Controleer hoeveel je bij elke leverancier nodig hebt. Kies ‘Inkoop instellen’ om verder te gaan met je eigen restaurant.
+
+## Gebruik in je restaurant
+
+In de testversie staat Inkopen onder BK of op het tabblad Inkooplijst. Je koppelt producten aan de juiste verpakking bij je leverancier. Voor ondersteunde webshops kun je aantallen aanpassen en de winkelwagens openen. Bevestig zelf de prijs, leverdatum en bestelling bij elke leverancier. De mogelijkheden verschillen per webshop en vestiging.
+
+De openbare demo gebruikt voorbeeldproducten en fictieve verpakkingen. Hij plaatst geen bestelling.
+
+## Beginnen met je voorraad
+
+Open ‘Voorraad tellen of je eigen inkooplijst openen’ onder de besteldemo. Vul je eigen gegevens in of pas een voorbeeld aan.
+
+| Keuken | Voorbeeldbestand | Lijstbestand |
+| --- | --- | --- |
+| Snackbar | [CSV](Snackbar.csv) | [JSON](Snackbar.json) |
+| Pizzeria | [CSV](Pizzeria.csv) | [JSON](Pizzeria.json) |
+| Lunchroom | [CSV](Lunchroom.csv) | [JSON](Lunchroom.json) |
 
 1. Wijzig de leverancier, artikelnaam, verpakking en het doel per artikel. Bij ‘Nodig’ vul je in wat je in totaal wilt hebben.
 2. Tel de voorraad. Vul bij een lege bak 0 in. Kies voor een nieuwe ronde ‘Tellen per plek’. In de tool loop je langs de diepvries, koeling, droge voorraad en overige artikelen.
