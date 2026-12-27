@@ -1,0 +1,36 @@
+{
+  "format": "bright-pos-inkooplijst",
+  "version": 1,
+  "items": [
+    {
+      "name": "Mozzarella",
+      "supplier": "QSTA",
+      "area": "other",
+      "unit": "kg",
+      "box": "zak",
+      "pack": "2,5",
+      "have": "0",
+      "need": "5"
+    },
+    {
+      "name": "Tomatensaus",
+      "supplier": "QSTA",
+      "area": "other",
+      "unit": "l",
+      "box": "fles",
+      "pack": "1",
+      "have": "0",
+      "need": "1"
+    },
+    {
+      "name": "Pizzadozen",
+      "supplier": "TakeAware",
+      "area": "other",
+      "unit": "st",
+      "box": "pak",
+      "pack": "50",
+      "have": "0",
+      "need": "50"
+    }
+  ]
+}

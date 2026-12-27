@@ -30,8 +30,8 @@
     .order-demo img{display:block;width:100%;height:auto}
     .order-lesson{align-items:center}
     .order-lesson a{display:inline-flex;align-items:center;min-height:44px}
-    #voorraad details{border-top:1px solid #ccdce8;margin-top:22px}
-    #voorraad summary{font-weight:720;cursor:pointer;padding:14px 0;color:#035577}
+    :is(#voorraad,#volgende-bestelling) details{border-top:1px solid #ccdce8;margin-top:22px}
+    :is(#voorraad,#volgende-bestelling) summary{font-weight:720;cursor:pointer;padding:14px 0;color:#035577}
     :focus-visible{outline:3px solid #0284c7;outline-offset:4px}
     h1,h2,h3{letter-spacing:-.035em;line-height:1.08;margin:0}
     h1{font-size:clamp(2.4rem,6.6vw,4.7rem);text-wrap:balance;max-width:20ch;margin:12px 0 22px}
@@ -44,14 +44,20 @@
     .cta:hover{background:#7dd3fc}
     .check{background:white;border:1px solid #dfe7ef;padding:clamp(16px,3vw,32px);border-radius:16px}
     .steps{padding:0;list-style:none;margin:0}
-    li{border-top:1px solid #dbe4ed;padding:20px 0;display:grid;grid-template-columns:48px 1fr;gap:4px}
+    .steps>li{border-top:1px solid #dbe4ed;padding:20px 0;display:grid;grid-template-columns:48px 1fr;gap:4px}
     label{display:flex;cursor:pointer;align-items:baseline;gap:14px;font-weight:760;line-height:1.25;font-size:21px}
     input{accent-color:#036789;flex:none;width:24px;height:24px;transform:translateY(4px);margin:0}
     .n{color:#006d94;font-weight:800;font-variant-numeric:tabular-nums;padding-top:1px}
-    li p,li a{margin-left:38px}
-    li a{display:inline-block}
+    .steps li p,.steps li a{margin-left:38px}
+    .steps li a{display:inline-block}
     .check small{font-size:15px;color:#425368}
     .follow{padding-block:48px}
+    #volgende-bestelling{border-block:1px solid #ccdce8;margin-bottom:32px;padding:24px 0 6px}
+    #volgende-bestelling :is(p,ol){max-width:76ch}
+    #volgende-bestelling li{margin-block:12px}
+    #volgende-bestelling li::marker{font-weight:750;color:#006d94}
+    #volgende-bestelling ol{padding-left:1.55em}
+    #volgende-bestelling h3{margin:0}
     .basket{padding-top:48px;scroll-margin-top:16px}
     .basket-shell{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:clamp(20px,4vw,48px)}
     .basket-fields{margin:10px 0}
@@ -76,10 +82,10 @@
     .en{background:#0f172a;color:#fff;padding:clamp(22px,5vw,44px);border-radius:16px}
     .en a{color:#7dd3fc}
     footer{padding-block:30px}
-    @media(max-width:590px){body{font-size:17px}.check{padding:18px 0;background:transparent;border-inline:0;border-radius:0}li{grid-template-columns:30px 1fr}li p,li a{margin-left:0}label{gap:9px;font-size:19px}}
+    @media(max-width:590px){body{font-size:17px}.check{padding:18px 0;background:transparent;border-inline:0;border-radius:0}.steps>li{grid-template-columns:30px 1fr}.steps li p,.steps li a{margin-left:0}label{gap:9px;font-size:19px}}
     @media print{
       body{color:#111;background:white;font-size:11pt}nav,.intro nav,.en,footer,.follow,.basket,.check small{display:none}
-      main,header,.intro,.check{padding:0}h1{font-size:22pt;max-width:none}h2{font-size:16pt}label{font-size:12pt}li{break-inside:avoid;padding:10px 0}
+      main,header,.intro,.check{padding:0}h1{font-size:22pt;max-width:none}h2{font-size:16pt}label{font-size:12pt}.steps>li{break-inside:avoid;padding:10px 0}
       a{font-size:10pt}p{margin:6px 0;max-width:none}input{width:16px;height:16px}
       .check{border:0}.check h2{margin-top:14px}.check::after{content:"Gratis tools en de kassademo vind je op brightkitchen.nl/pos/tools/";display:block;margin-top:1em}
     }
@@ -209,6 +215,19 @@
     </section>
     <section class="follow">
       <h2>Na je eerste week</h2>
+      <aside id="volgende-bestelling" aria-labelledby="week-titel">
+        <h3 id="week-titel">Elke week dezelfde inkooplijst?</h3>
+        <p><a href="https://brightkitchen.nl/pos/inkooplijst-maken/#mijn-bestellijst">Maak je eigen bestellijst</a> zonder account. Kies je producten en de leverancier per artikel. Sla de lijst op voordat je het tabblad sluit. Open het bestand bij je volgende bestelronde en neem de aantallen over of begin op nul.</p>
+        <details>
+          <summary>Probeer het met 50 extra pizzadozen</summary>
+          <ol>
+            <li><a href="inkoop/Proefbestelling.json" download>Bewaar de proefbestelling (JSON)</a>. Het voorbeeld heeft drie artikelen bij twee leveranciers.</li>
+            <li>Open je bestellijst via de link hierboven. Kies <strong>Lijst openen</strong> en selecteer het bestand. Controleer de vier verpakkingen. Kies <strong>Bestelaantallen overnemen</strong>.</li>
+            <li>Tik bij pizzadozen op <strong>+</strong>. Kijk bij <strong>Bekijk per leverancier</strong> wat je nodig hebt bij TakeAware.</li>
+          </ol>
+          <p>Je ziet nu twee pakken van 50 pizzadozen. Bij QSTA staan nog steeds twee zakken mozzarella en één fles tomatensaus. De verpakkingen zijn voorbeelden. De oefening plaatst geen bestelling.</p>
+        </details>
+      </aside>
       <div class="grid">
         <article><h3>Controleer je kosten</h3><p>Bekijk de bedragen op je Thuisbezorgd-factuur. Het eerste overzicht is gratis. Voor downloads heb je een Bright POS-account nodig.</p><a href="https://brightkitchen.nl/pos/thuisbezorgd-factuur-naar-excel/">Bekijk je weekfactuur</a></article>
         <article><h3>Is één gerecht genoeg?</h3><p>Pak een veelbesteld gerecht. Haalt een gast daarmee je bestelminimum? <a href="https://brightkitchen.nl/pos/bezorgkosten-vergelijken/">Vergelijk je tarieven</a> met de cijfers voor jouw plaats.</p><a href="https://brightkitchen.nl/rapport/#bezorgcijfers">Kies je plaats en download de cijfers (pdf)</a></article>
