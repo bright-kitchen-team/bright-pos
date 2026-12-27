@@ -14,6 +14,17 @@
 
 [De film van 30 seconden](https://brightkitchen.nl/pos/demo/inkopen/) begint met zes verpakkingen. De kok neemt een extra doos friet, een extra pak cheddar en één pak bakjes minder. [Open die zeven verpakkingen](https://brightkitchen.nl/pos/inkooplijst-maken/#uit-de-video). Voeg nu zelf een doos friet toe. Bij QSTA staan vijf dozen, bij Bay Leaf twee pakken en bij TakeAware één pak. Je kunt de aantallen terugzetten met **−**.
 
+## Oefen met je team
+
+Laat één collega het aantal verpakkingen kiezen en een ander de winkelwagens controleren. Open een nieuwe demo om met de oorspronkelijke aantallen te beginnen.
+
+| Keuken | Opdracht | Controle na één tik op + |
+| --- | --- | --- |
+| [Pizzeria](https://brightkitchen.nl/pos/inkooplijst-maken/#bestellen-pizzeria) | Bestel 7,5 kg mozzarella in zakken van 2,5 kg. | Drie zakken. Acht verpakkingen bij Pizza Store, twee bij Paardekooper. |
+| [Lunchroom](https://brightkitchen.nl/pos/inkooplijst-maken/#bestellen-lunchroom) | Bestel 100 soepbekers in pakken van 50 stuks. | Twee pakken bij TakeAware. De zes verpakkingen bij Sligro blijven staan. |
+
+[Deel de drie oefeningen als pdf](https://brightkitchen.nl/pos/inkooplijst-maken/inkopen-met-bright-pos.pdf). Elke pagina bevat een QR-code en een link naar de bijbehorende voorbeeldkeuken. De demo plaatst geen bestellingen.
+
 ## Je leveranciers instellen
 
 Zoek vóór het inloggen op de inkooppagina naar je leverancier. De lijst van 48 webshops laat per leverancier zien welke stap in de testversie is gecontroleerd. Bij 11 webshops is een verpakking toegevoegd en het nieuwe aantal bevestigd na inloggen, bij 8 als gast. Bij andere leveranciers open je bijvoorbeeld het product en pas je de hoeveelheid zelf aan.
