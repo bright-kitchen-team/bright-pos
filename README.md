@@ -91,9 +91,11 @@ Bright Kitchen, [Bezorgkosten en minimum bestelbedrag in Nederland, 20 december 
 
 ## Eén boodschappenlijst, drie winkelwagens
 
-[Probeer Inkopen in Bright POS](https://brightkitchen.nl/pos/inkooplijst-maken/). Kies op één scherm je aantallen voor QSTA, Bay Leaf en TakeAware. Verander de leverancier van één product en de winkelwagens veranderen direct mee. De gratis demo werkt zonder account en plaatst geen bestellingen.
+[Bekijk de film van 30 seconden](https://brightkitchen.nl/pos/demo/inkopen/) en [open de lijst met zeven verpakkingen](https://brightkitchen.nl/pos/inkooplijst-maken/#uit-de-video). Kies op één scherm je aantallen voor QSTA, Bay Leaf en TakeAware. Verander de leverancier van één product en de winkelwagens veranderen direct mee. De gratis demo werkt zonder account en plaatst geen bestellingen.
 
-[![Besteldemo van Bright POS met drie aparte winkelwagens](inkoop/bright-pos-bestelscherm.png)](https://brightkitchen.nl/pos/inkooplijst-maken/)
+[![Probeer de voorbeeldlijst met zeven verpakkingen bij drie leveranciers](inkoop/zeven-verpakkingen.png)](https://brightkitchen.nl/pos/inkooplijst-maken/#uit-de-video)
+
+**Probeer één extra doos friet.** Druk bij friet op **+** en kies **Bekijk winkelwagens**. Je ziet nu bij QSTA vier dozen friet en één doos burgers. De twee pakken cheddar en het pak bakjes bij de andere leveranciers blijven gelijk.
 
 Kies ‘Inkoop instellen’ voor de aanmelding van je restaurant. In de testversie van de POS kun je voor ondersteunde leveranciers producten koppelen en hun winkelwagens vullen. Je controleert de leverdatum en bevestigt in elke webshop.
 

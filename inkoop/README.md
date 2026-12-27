@@ -4,15 +4,23 @@
 
 [![Je boodschappenlijst en de winkelwagens van QSTA, Bay Leaf en TakeAware](bright-pos-bestelscherm.png)](https://brightkitchen.nl/pos/inkooplijst-maken/)
 
-## Probeer dit in een halve minuut
+## Probeer het met de zes verpakkingen hierboven
 
 1. Voeg één doos friet toe. Bij QSTA gaat de teller van drie naar vier dozen. De andere winkelwagens blijven gelijk.
 2. Haal het pak cheddar weg. De winkelwagen van Bay Leaf verdwijnt uit de demo. Je ziet nu zes verpakkingen bij twee leveranciers.
 3. Kies ‘Bekijk winkelwagens’. Controleer hoeveel je bij elke leverancier nodig hebt. Kies ‘Inkoop instellen’ om verder te gaan met je eigen restaurant.
 
-## Gebruik in je restaurant
+## Oefen met de lijst uit de film
 
-In de testversie staat Inkopen onder BK of op het tabblad Inkooplijst. Je koppelt producten aan de juiste verpakking bij je leverancier. Voor ondersteunde webshops kun je aantallen aanpassen en de winkelwagens openen. Bevestig zelf de prijs, leverdatum en bestelling bij elke leverancier. De mogelijkheden verschillen per webshop en vestiging.
+[De film van 30 seconden](https://brightkitchen.nl/pos/demo/inkopen/) begint met zes verpakkingen. De kok neemt een extra doos friet, een extra pak cheddar en één pak bakjes minder. [Open die zeven verpakkingen](https://brightkitchen.nl/pos/inkooplijst-maken/#uit-de-video). Voeg nu zelf een doos friet toe. Bij QSTA staan vijf dozen, bij Bay Leaf twee pakken en bij TakeAware één pak. Je kunt de aantallen terugzetten met **−**.
+
+## Je leveranciers instellen
+
+1. Kies **Inkoop instellen** in de demo en meld je aan bij Bright POS. Kies de vestiging waarvoor je inkoopt.
+2. Kies je webshops bij **Mijn leveranciers**. Open ze één voor één en gebruik het account van die vestiging bij de leverancier. Houd Bright POS open. De keuzes op de webpagina zijn tijdelijk.
+3. Heb je toegang tot de testversie? Ga in Bright POS naar **BK → Inkopen**. Werk je met een merk, ga dan via **BK → Inkooplijst → Inkopen**.
+4. Koppel elk product aan het juiste artikel en de juiste verpakkingsgrootte. Controleer je bezorgaccount, vestiging en leverdatum. De mogelijkheden verschillen per leverancier.
+5. Bij ondersteunde webshops werk je de aantallen bij vanuit de POS. Open de winkelwagens en controleer per leverancier de prijs, hoeveelheid en bezorgdag. Je bevestigt en betaalt in de webshop van die leverancier.
 
 De openbare demo gebruikt voorbeeldproducten en fictieve verpakkingen. Hij plaatst geen bestelling.
 

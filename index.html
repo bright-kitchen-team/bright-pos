@@ -28,6 +28,8 @@
     a:hover{text-decoration-thickness:2px}
     .order-demo{display:block;padding:clamp(5px,1.5vw,16px);background:white;border-radius:12px;margin:20px auto}
     .order-demo img{display:block;width:100%;height:auto}
+    .order-lesson{align-items:center}
+    .order-lesson a{display:inline-flex;align-items:center;min-height:44px}
     #voorraad details{border-top:1px solid #ccdce8;margin-top:22px}
     #voorraad summary{font-weight:720;cursor:pointer;padding:14px 0;color:#035577}
     :focus-visible{outline:3px solid #0284c7;outline-offset:4px}
@@ -159,11 +161,24 @@
     <section class="basket" id="voorraad" aria-labelledby="genoeg">
       <div class="meta">Inkopen in Bright POS</div>
       <h2 id="genoeg">Al je leveranciers. Eén bestelscherm.</h2>
-      <p>Friet en burgers bij QSTA, cheddar bij Bay Leaf en bakjes bij TakeAware. Kies op één boodschappenlijst hoeveel verpakkingen je nodig hebt. Bekijk hoe Bright POS de artikelen over de drie winkelwagens verdeelt.</p>
-      <a class="order-demo" href="https://brightkitchen.nl/pos/inkooplijst-maken/"><img width="1100" height="511" loading="lazy" src="inkoop/bright-pos-bestelscherm.png" alt="Probeer het bestelscherm van Bright POS met vier producten, zes verpakkingen en drie winkelwagens"></a>
-      <p><a class="cta" href="https://brightkitchen.nl/pos/inkooplijst-maken/">Probeer Inkopen in Bright POS</a></p>
-      <p>Kies in de demo ‘Inkoop instellen’ om met je restaurant verder te gaan. In de testversie van de POS kun je bij ondersteunde webshops de winkelwagens bijwerken. Je controleert de prijzen en bezorgdag en bevestigt bij elke leverancier.</p>
-      <small>Gratis oefenen met voorbeeldproducten en fictieve verpakkingen. De demo plaatst geen bestellingen.</small>
+      <p>Friet en burgers bij QSTA, cheddar bij Bay Leaf en bakjes bij TakeAware. Met Bright POS kies je de aantallen op één boodschappenlijst en zie je meteen wat er per leverancier in de winkelwagen komt.</p>
+      <nav class="order-lesson" aria-label="Inkopen uitproberen">
+        <a class="cta" href="https://brightkitchen.nl/pos/inkooplijst-maken/#uit-de-video">Probeer de lijst uit de film</a>
+        <a href="https://brightkitchen.nl/pos/demo/inkopen/">Bekijk de film van 30 seconden</a>
+      </nav>
+      <small>Gratis oefenen zonder account. De demo gebruikt voorbeelden en plaatst geen bestellingen.</small>
+      <a class="order-demo" href="https://brightkitchen.nl/pos/inkooplijst-maken/#uit-de-video"><img width="1100" height="511" loading="lazy" src="inkoop/zeven-verpakkingen.png" alt="Open de demo met vier dozen bij QSTA, twee pakken bij Bay Leaf en één pak bij TakeAware"></a>
+      <h3>Je hebt één extra doos friet nodig. Wat verandert er?</h3>
+      <p>Open de lijst met zeven verpakkingen. Tik bij friet op <strong>+</strong> en kies <strong>Bekijk winkelwagens</strong>. Controleer bij welke leverancier de extra doos staat.</p>
+      <details class="order-answer">
+        <summary>Controleer je antwoord</summary>
+        <p>QSTA gaat van vier naar vijf dozen. Je hebt nu vier dozen friet en één doos burgers. Bay Leaf blijft op twee pakken cheddar en TakeAware op één pak bakjes. Samen zijn dat acht verpakkingen.</p>
+      </details>
+      <aside aria-label="Je eigen leveranciers instellen">
+        <h3>Voor je eigen restaurant</h3>
+        <p>Kies <strong>Inkoop instellen</strong>, log in en selecteer je vestiging. Kies onder <strong>Mijn leveranciers</strong> je webshops en log bij elke leverancier in met je eigen account.</p>
+        <p>Met toegang tot de testversie koppel je de artikelen in Bright POS. Bij ondersteunde leveranciers kun je hier de winkelwagens vullen. Controleer prijs, hoeveelheid en bezorgdag in elke webshop en rond daar je bestelling af.</p>
+      </aside>
       <details>
         <summary>Eigen voorraad als uitgangspunt gebruiken</summary>
         <p>Open in het bestelscherm ‘Voorraad tellen of je eigen inkooplijst openen’. Met ‘Lijst openen’ kun je een van deze voorbeelden aanpassen. Controleer de verpakking en het assortiment bij de leverancier.</p>
