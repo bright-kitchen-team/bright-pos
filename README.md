@@ -89,6 +89,12 @@ De plaats is die van de aanbieder. Eén keuken kan meerdere merken aanbieden en 
 **Bron**  
 Bright Kitchen, [Bezorgkosten en minimum bestelbedrag in Nederland, 20 december 2026](https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#methode). Vermeld bij het delen ook de peildatum, het gebied en het aantal vermeldingen.
 
+## Hoeveel moet ik vóór mijn volgende dienst inkopen?
+
+Voor 6 kg mozzarella met 1,5 kg op voorraad heb je nog 4,5 kg nodig. Bij 2,5 kg per zak koop je twee zakken. Na levering ligt er 6,5 kg in de koeling. Controleer de juiste verpakking altijd op de bestelsite van je leverancier.
+
+[Reken het zelf uit met dit pizzeriavoorbeeld](https://brightkitchen.nl/pos/inkooplijst-maken/#pizza) of gebruik een van de bewerkbare [voorbeeldlijsten en de uitleg van het bestandsformaat](inkoop/). De bestanden bevatten fictieve voorraad, los van het onderzoek naar bezorgkosten.
+
 ## Zelf een bezorgdienst opzetten
 
 Bereken [wat je per gerecht overhoudt bij afhalen, zelf bezorgen en platformbezorging](https://brightkitchen.nl/pos/foodcost-berekenen/). Gebruik daarna de [afdrukbare checklist voor je eerste bezorgdienst](https://bright-kitchen-team.github.io/bright-pos/) of [probeer de Bright POS-demo](https://brightkitchen.nl/pos/#demo) zonder installatie.

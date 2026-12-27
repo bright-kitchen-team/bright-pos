@@ -1,0 +1,56 @@
+{
+  "format": "bright-pos-inkooplijst",
+  "version": 1,
+  "items": [
+    {
+      "name": "Deegbollen",
+      "supplier": "Pizza Store",
+      "area": "freezer",
+      "unit": "st",
+      "box": "doos",
+      "pack": "24",
+      "have": "18",
+      "need": "54"
+    },
+    {
+      "name": "Mozzarella",
+      "supplier": "Pizza Store",
+      "area": "fridge",
+      "unit": "kg",
+      "box": "zak",
+      "pack": "2,5",
+      "have": "1,5",
+      "need": "6"
+    },
+    {
+      "name": "Tomatensaus",
+      "supplier": "Pizza Store",
+      "area": "dry",
+      "unit": "kg",
+      "box": "doos",
+      "pack": "3",
+      "have": "2",
+      "need": "10"
+    },
+    {
+      "name": "Pizzadozen",
+      "supplier": "Paardekooper",
+      "area": "other",
+      "unit": "st",
+      "box": "pak",
+      "pack": "50",
+      "have": "35",
+      "need": "90"
+    },
+    {
+      "name": "Servetten",
+      "supplier": "Paardekooper",
+      "area": "other",
+      "unit": "st",
+      "box": "pak",
+      "pack": "250",
+      "have": "220",
+      "need": "180"
+    }
+  ]
+}

@@ -80,7 +80,7 @@
   </style>
 </head>
 <body>
-  <header><b>Bright <span>POS</span></b><nav aria-label="Navigatie"><a href="#checklist">Checklist</a><a href="#winkelmand">Bestelbedrag</a><a href="#english" lang="en">English</a></nav></header>
+  <header><b>Bright <span>POS</span></b><nav aria-label="Navigatie"><a href="#checklist">Checklist</a><a href="#winkelmand">Bestelbedrag</a><a href="#voorraad">Inkoop</a><a href="#english" lang="en">English</a></nav></header>
   <main>
     <section class="intro">
       <div class="meta">Werkblad voor bezorgrestaurants</div>
@@ -150,6 +150,19 @@
         <h3>Hoe vaak past € 15 inclusief bezorging?</h3>
         <p>Bij 9.352 van 13.443 onderzochte vermeldingen op Thuisbezorgd pasten het minimum en de bezorgkosten samen binnen € 15. Bij 1.539 andere vermeldingen paste het minimum alleen zonder bezorgkosten. De steekproef van Bright Kitchen op 20 december 2026 meet tarieven. Het kan per adres verschillen of er een passend gerecht beschikbaar is.</p>
         <nav aria-label="Bezorgdata"><a href="https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#bestelbudget">Vergelijk vijf budgetten in 45 plaatsen</a><a href="data/bestelbudget.csv" type="text/csv" download="bestelbudget.csv">Download de 230 vergelijkingen (CSV)</a></nav>
+      </aside>
+    </section>
+    <section class="basket" id="voorraad" aria-labelledby="genoeg">
+      <div class="meta">Voor de volgende dienst</div>
+      <h2 id="genoeg">Hoeveel mozzarella moet je inkopen?</h2>
+      <p>Je wilt 6 kg mozzarella klaar hebben. Er ligt nog 1,5 kg in de koeling en je leverancier verkoopt zakken van 2,5 kg. Je komt 4,5 kg tekort. Met twee zakken heb je straks 6,5 kg, een halve kilo boven je doel.</p>
+      <p><a class="cta" href="https://brightkitchen.nl/pos/inkooplijst-maken/#pizza">Probeer dit in de gratis inkooplijst</a></p>
+      <p>Tel per bewaarplek en controleer daarna de bestellijst per leverancier. Je kunt je eigen artikelen gebruiken en de lijst de volgende dienst opnieuw openen. Je bestelt zelf bij de leverancier.</p>
+      <aside aria-label="Telvoorbeelden downloaden">
+        <h3>Liever eerst tellen in Excel?</h3>
+        <p>Open een voorbeeld en vervang ‘In huis’ en ‘Nodig’ door je eigen aantallen. Bewaar de CSV met puntkomma’s en open hem in de tool. Die berekent je nieuwe advies.</p>
+        <nav aria-label="CSV-voorbeelden"><a href="inkoop/Snackbar.csv" download>Snackbar (CSV)</a><a href="inkoop/Pizzeria.csv" download>Pizzeria (CSV)</a><a href="inkoop/Lunchroom.csv" download>Lunchroom (CSV)</a></nav>
+        <small>De artikelen, leveranciers en verpakkingen zijn voorbeelden. Controleer je actuele assortiment en het aantal stuks of kilo’s per verpakking.</small>
       </aside>
     </section>
     <section class="follow">

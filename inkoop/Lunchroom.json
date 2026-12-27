@@ -1,0 +1,56 @@
+{
+  "format": "bright-pos-inkooplijst",
+  "version": 1,
+  "items": [
+    {
+      "name": "Ciabatta",
+      "supplier": "Sligro",
+      "area": "freezer",
+      "unit": "st",
+      "box": "doos",
+      "pack": "20",
+      "have": "6",
+      "need": "42"
+    },
+    {
+      "name": "Kaas",
+      "supplier": "Sligro",
+      "area": "fridge",
+      "unit": "kg",
+      "box": "pak",
+      "pack": "1",
+      "have": "0,4",
+      "need": "2,5"
+    },
+    {
+      "name": "Hummus",
+      "supplier": "Sligro",
+      "area": "fridge",
+      "unit": "kg",
+      "box": "emmer",
+      "pack": "0,5",
+      "have": "1",
+      "need": "1,5"
+    },
+    {
+      "name": "Soepbekers",
+      "supplier": "TakeAware",
+      "area": "other",
+      "unit": "st",
+      "box": "pak",
+      "pack": "50",
+      "have": "18",
+      "need": "45"
+    },
+    {
+      "name": "Papieren tassen",
+      "supplier": "TakeAware",
+      "area": "other",
+      "unit": "st",
+      "box": "pak",
+      "pack": "100",
+      "have": "72",
+      "need": "55"
+    }
+  ]
+}

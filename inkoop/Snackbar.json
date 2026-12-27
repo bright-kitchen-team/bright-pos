@@ -1,0 +1,56 @@
+{
+  "format": "bright-pos-inkooplijst",
+  "version": 1,
+  "items": [
+    {
+      "name": "Friet",
+      "supplier": "QSTA",
+      "area": "freezer",
+      "unit": "kg",
+      "box": "doos",
+      "pack": "10",
+      "have": "6",
+      "need": "22"
+    },
+    {
+      "name": "Burgers",
+      "supplier": "QSTA",
+      "area": "freezer",
+      "unit": "st",
+      "box": "doos",
+      "pack": "24",
+      "have": "12",
+      "need": "60"
+    },
+    {
+      "name": "Hamburgerbroodjes",
+      "supplier": "QSTA",
+      "area": "dry",
+      "unit": "st",
+      "box": "doos",
+      "pack": "12",
+      "have": "10",
+      "need": "46"
+    },
+    {
+      "name": "Frietbakjes",
+      "supplier": "TakeAware",
+      "area": "other",
+      "unit": "st",
+      "box": "doos",
+      "pack": "100",
+      "have": "50",
+      "need": "200"
+    },
+    {
+      "name": "Servetten",
+      "supplier": "TakeAware",
+      "area": "other",
+      "unit": "st",
+      "box": "doos",
+      "pack": "250",
+      "have": "300",
+      "need": "200"
+    }
+  ]
+}
