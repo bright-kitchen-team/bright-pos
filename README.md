@@ -6,6 +6,20 @@ Bij **€ 12,50** aan eten en drinken haal je bij 7.927 vermeldingen het bestelm
 
 [Vergelijk je eigen plaats](https://brightkitchen.nl/pos/bezorgkosten-vergelijken/) · [Download de twee pagina’s met alle plaatsen (pdf)](https://brightkitchen.nl/pos/bezorgkosten-vergelijken/bezorgkosten-nederland-2026-12-20.pdf)
 
+## Hoe ver komt een gast met € 15 inclusief bezorging?
+
+Bij **9.352 van de 13.443 vermeldingen (69,6%)** was het minimum plus de bezorgkosten hooguit € 15. Laat je de bezorgkosten weg, dan past het minimum bij 10.891 vermeldingen. Bij **1.539** past het minimum dus wel, maar komt het totaal door de bezorgkosten boven € 15 uit.
+
+| Gebied | Vermeldingen | Minimum past | Inclusief bezorging past | Door bezorging boven € 15 |
+|:--|--:|--:|--:|--:|
+| [Amsterdam](https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#budget-plaats-amsterdam-1500) | 1.670 | 1.509 | 1.437 | 72 |
+| [Rotterdam](https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#budget-plaats-rotterdam-1500) | 906 | 810 | 741 | 69 |
+| [Den Haag](https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#budget-plaats-den-haag-1500) | 785 | 677 | 616 | 61 |
+| [Utrecht](https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#budget-plaats-utrecht-1500) | 476 | 424 | 398 | 26 |
+| [Groningen](https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#budget-plaats-groningen-1500) | 295 | 281 | 260 | 21 |
+
+We tellen het getoonde minimum en de bezorgkosten **van dezelfde vermelding** bij elkaar op. Een gast moet ook echt een combinatie van gerechten voor dat bedrag kunnen samenstellen. Servicekosten, kortingen en de precieze gerechten zijn buiten beschouwing gelaten. Met de [grafiek per plaats en de rekenmethode](https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#bestelbudget) kun je ook € 10, € 12,50, € 20 of € 25 testen.
+
 ## Wat verandert er bij € 2,50 meer?
 
 | Plaats | Vermeldingen | Minimum t/m € 12,50 | Minimum t/m € 15 | Verschil |
@@ -24,16 +38,20 @@ Stel dat een gast in [Rotterdam](https://brightkitchen.nl/pos/bezorgkosten-verge
 
 Pak een gerecht dat je vaak los verkoopt. Ligt de prijs onder jouw minimum? Bereken wat een gast minstens moet bijbestellen en bekijk of je een passend bijgerecht voor dat bedrag aanbiedt. Bij een hoofdgerecht van € 12,50 en een minimum van € 15 is het verschil € 2,50. Bezorgkosten tellen hierbij niet mee.
 
+[Bereken je eigen minimum](https://brightkitchen.nl/pos/minimum-bestelbedrag-berekenen/) met de kosten per rit en het bedrag dat je per order wilt overhouden. Controleer daarna op de [checklist voor je eerste bezorgdienst](https://bright-kitchen-team.github.io/bright-pos/#winkelmand) wat je gast in elk geval moet uitgeven.
+
 ## De bestanden gebruiken
 
 | Bestand | Inhoud |
 |:--|:--|
 | [plaatsen.csv](data/plaatsen.csv) | 45 plaatsen met elk minstens 50 vermeldingen, samen 8.945 vermeldingen |
 | [steekproef.csv](data/steekproef.csv) | Eén totaal voor alle 13.443 vermeldingen, inclusief de 45 plaatsen en 4.498 vermeldingen elders |
+| [bestelbudget.csv](data/bestelbudget.csv) | 230 rijen met vijf budgetten per plaats en voor de hele steekproef, inclusief de invloed van bezorgkosten |
 | [datapackage.json](datapackage.json) | Bronnen, veldnamen, eenheden, gegevenstypen en controlesommen |
 
 Gebruik de aparte totaalrij voor de hele steekproef. Tel die nooit op bij de plaatsen. De csv-bestanden gebruiken UTF-8 en een komma als scheidingsteken. Alle bedragen staan in **eurocenten**. Voor Excel vind je op de [onderzoekspagina](https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#methode) ook bestanden met bedragen in euro’s en een decimale komma.
 
+- In `bestelbudget.csv` is de combinatie peildatum, gebied en budget uniek. Kies één budget. Dezelfde vermelding kan bij meerdere budgetten meetellen. Trek `inclusief_bezorgkosten_past` van `minimum_past` af om het laatste aantal te controleren.
 - `bezorgkosten_nul` telt hoeveel vermeldingen € 0 als bezorgkosten toonden. Er kunnen nog servicekosten gelden.
 - `minimum_tm_1250` telt hoeveel vermeldingen een minimum van € 12,50 of lager hadden. De vijf aantallen zijn cumulatief. Trek twee kolommen van elkaar af om een interval te berekenen.
 - `p25` en `p75` zijn het 25e en 75e percentiel. Per percentiel ronden we de rang naar boven af. Bij een even aantal is de mediaan het gemiddelde van de twee middelste bedragen, afgerond op centen.
@@ -47,6 +65,19 @@ with open("data/plaatsen.csv", encoding="utf-8", newline="") as bestand:
     for rij in csv.DictReader(bestand):
         verschil = int(rij["minimum_tm_1500"]) - int(rij["minimum_tm_1250"])
         print(rij["gebied"], verschil)
+```
+
+Dit voorbeeld reproduceert de vergelijking bij € 15 voor de hele steekproef.
+
+```python
+import csv
+
+with open("data/bestelbudget.csv", encoding="utf-8", newline="") as bestand:
+    rij = next(r for r in csv.DictReader(bestand)
+               if r["gebied"] == "Hele steekproef" and int(r["budget_cent"]) == 1500)
+    aantal = int(rij["inclusief_bezorgkosten_past"])
+    verschil = int(rij["minimum_past"]) - aantal
+    print(aantal, verschil, round(100 * aantal / int(rij["vermeldingen"]), 1))
 ```
 
 ## Wat is er gemeten?

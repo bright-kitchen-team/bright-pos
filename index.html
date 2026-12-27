@@ -9,6 +9,10 @@
   <meta property="og:url" content="https://bright-kitchen-team.github.io/bright-pos/">
   <meta property="og:title" content="Eerste bezorgdienst? Loop de checklist door met je team">
   <meta property="og:description" content="Een gratis werkblad met vijf controles voor Nederlandse bezorgrestaurants.">
+  <meta property="og:image" content="https://brightkitchen.nl/assets/deelkaarten/tools-9a6d72a3fd.png">
+  <meta property="og:image:alt" content="Gratis tools voor restaurants met een proefbon, factuurcheck en ritkosten.">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="nl_NL">
   <style>
@@ -42,6 +46,24 @@
     li a{display:inline-block}
     .check small{font-size:15px;color:#425368}
     .follow{padding-block:48px}
+    .basket{padding-top:48px;scroll-margin-top:16px}
+    .basket-shell{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:clamp(20px,4vw,48px)}
+    .basket-fields{margin:10px 0}
+    .basket label{font-size:17px;font-weight:650;align-items:center;justify-content:space-between;line-height:1.32;padding:12px 0;border-bottom:1px solid #d5e0eb}
+    .basket input{border:1px solid #678097;padding:10px 8px;transform:none;width:108px;text-align:right;font:inherit;line-height:1.35;height:auto;border-radius:8px;color:#0d192d}
+    .basket input[aria-invalid=true]{border:2px solid #9b1c21}
+    .basket button{border:0;background:transparent;color:#036789;font-size:16px;min-height:44px;text-decoration:underline;cursor:pointer;padding:8px 0}
+    .outcome{padding:clamp(18px,3vw,32px);background:#102039;color:white;border-radius:14px;min-width:0;align-self:start}
+    .outcome strong{display:block;color:#70e1ff;font-size:clamp(2rem,4vw,3rem);margin:.1em 0;letter-spacing:-.04em;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+    .outcome p{margin-block:8px}
+    .outcome a{color:#94edff}
+    .basket aside{border-top:1px solid #ccdce8;padding-block:20px 0;margin-top:12px}
+    .basket aside p{max-width:76ch}
+    .basket small{display:block;color:#485d71;max-width:76ch;line-height:1.55;margin-top:8px}
+    :focus-visible{outline:3px solid #047b98;outline-offset:3px}
+    .outcome :focus-visible{outline-color:#a1eaff}
+    @media(max-width:750px){.basket-shell{grid-template-columns:minmax(0,1fr);gap:12px}.basket label{flex-wrap:wrap}}
+    @media(max-width:395px){.basket label{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}.basket input{width:100%;text-align:left}}
     .grid{margin-top:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:18px}
     .grid article{display:flex;flex-direction:column;border:1px solid #cbd5e1;background:white;border-radius:12px;padding:22px}
     .grid article>a{margin-top:auto;min-height:44px;display:flex;align-items:center}
@@ -50,7 +72,7 @@
     footer{padding-block:30px}
     @media(max-width:590px){body{font-size:17px}.check{padding:18px 0;background:transparent;border-inline:0;border-radius:0}li{grid-template-columns:30px 1fr}li p,li a{margin-left:0}label{gap:9px;font-size:19px}}
     @media print{
-      body{color:#111;background:white;font-size:11pt}nav,.intro nav,.en,footer,.follow,.check small{display:none}
+      body{color:#111;background:white;font-size:11pt}nav,.intro nav,.en,footer,.follow,.basket,.check small{display:none}
       main,header,.intro,.check{padding:0}h1{font-size:22pt;max-width:none}h2{font-size:16pt}label{font-size:12pt}li{break-inside:avoid;padding:10px 0}
       a{font-size:10pt}p{margin:6px 0;max-width:none}input{width:16px;height:16px}
       .check{border:0}.check h2{margin-top:14px}.check::after{content:"Gratis tools en de kassademo vind je op brightkitchen.nl/pos/tools/";display:block;margin-top:1em}
@@ -58,7 +80,7 @@
   </style>
 </head>
 <body>
-  <header><b>Bright <span>POS</span></b><nav aria-label="Navigatie"><a href="#checklist">Checklist</a><a href="#english" lang="en">English</a></nav></header>
+  <header><b>Bright <span>POS</span></b><nav aria-label="Navigatie"><a href="#checklist">Checklist</a><a href="#winkelmand">Bestelbedrag</a><a href="#english" lang="en">English</a></nav></header>
   <main>
     <section class="intro">
       <div class="meta">Werkblad voor bezorgrestaurants</div>
@@ -98,12 +120,44 @@
       </ol>
       <small>De vinkjes staan alleen op deze pagina. Er is geen account nodig voor deze checklist.</small>
     </section>
+    <section class="basket" id="winkelmand" aria-labelledby="bedrag">
+      <div class="meta">Proefbestelling</div>
+      <h2 id="bedrag">Kan je gast één gerecht laten bezorgen?</h2>
+      <p>Neem je best verkochte gerecht met de gekozen opties. Kijk wat de gast minstens moet bijbestellen om je minimum te halen en wat de bezorging toevoegt.</p>
+      <div class="basket-shell">
+        <div>
+          <div class="basket-fields" hidden>
+            <label>Gerecht met opties (€)<input id="dish" value="12,50" inputmode="decimal" maxlength="10" autocomplete="off"></label>
+            <label>Minimum aan gerechten (€)<input id="minimum" value="15,00" inputmode="decimal" maxlength="10" autocomplete="off"></label>
+            <label>Bezorgkosten (€)<input id="delivery" value="2,50" inputmode="decimal" maxlength="10" autocomplete="off"></label>
+            <label>Budget van je gast (€)<input id="budget" value="15,00" inputmode="decimal" maxlength="10" autocomplete="off"></label>
+            <button type="button" id="reset">Herstel voorbeeld</button>
+          </div>
+          <noscript><p>Een pizza van €12,50 en een minimum van €15 vragen om minstens €2,50 aan extra gerechten. Met €2,50 bezorgkosten is €15 budget te weinig.</p></noscript>
+          <small>We rekenen met één vast bezorgtarief, zonder servicekosten en kortingen. Een bijgerecht op je kaart kan duurder zijn dan het ontbrekende bedrag. Je invoer blijft in je browser.</small>
+        </div>
+        <div class="outcome">
+          <div role="status" aria-atomic="true" id="costs">
+            <b id="heading">Voorbeeld · minimaal te betalen</b>
+            <strong id="total">€ 17,50</strong>
+            <p id="top-up">Minstens € 2,50 bijbestellen om je minimum te halen.</p>
+            <p id="gap">Dat is € 2,50 boven het budget.</p>
+          </div>
+          <p><a href="https://brightkitchen.nl/pos/minimum-bestelbedrag-berekenen/">Bereken welk minimum je bezorgkosten dekt</a></p>
+        </div>
+      </div>
+      <aside aria-label="Vergelijking met de steekproef">
+        <h3>Hoe vaak past € 15 inclusief bezorging?</h3>
+        <p>Bij 9.352 van 13.443 onderzochte vermeldingen op Thuisbezorgd pasten het minimum en de bezorgkosten samen binnen € 15. Bij 1.539 andere vermeldingen paste het minimum alleen zonder bezorgkosten. De steekproef van Bright Kitchen op 20 december 2026 meet tarieven. Het kan per adres verschillen of er een passend gerecht beschikbaar is.</p>
+        <nav aria-label="Bezorgdata"><a href="https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#bestelbudget">Vergelijk vijf budgetten in 45 plaatsen</a><a href="data/bestelbudget.csv" type="text/csv" download="bestelbudget.csv">Download de 230 vergelijkingen (CSV)</a></nav>
+      </aside>
+    </section>
     <section class="follow">
       <h2>Na je eerste week</h2>
       <div class="grid">
         <article><h3>Controleer je kosten</h3><p>Bekijk de bedragen op je Thuisbezorgd-factuur. Het eerste overzicht is gratis. Voor downloads heb je een Bright POS-account nodig.</p><a href="https://brightkitchen.nl/pos/thuisbezorgd-factuur-naar-excel/">Bekijk je weekfactuur</a></article>
         <article><h3>Is één gerecht genoeg?</h3><p>Pak een veelbesteld gerecht. Haalt een gast daarmee je bestelminimum? <a href="https://brightkitchen.nl/pos/bezorgkosten-vergelijken/">Vergelijk je tarieven</a> met de cijfers voor jouw plaats.</p><a href="https://brightkitchen.nl/rapport/#bezorgcijfers">Kies je plaats en download de cijfers (pdf)</a></article>
-        <article><h3>Ruimte in de keuken?</h3><p>Vul je vrije keukenminuten en kosten in. Bekijk hoeveel extra orders je aankunt en wat er overblijft per maand.</p><a href="https://brightkitchen.nl/pos/bezorgmerk-berekenen/">Reken een bezorgmerk door</a></article>
+        <article><h3>Ruimte in de keuken?</h3><p>Gebruik een van de <a href="https://brightkitchen.nl/virtuele-franchise/">zeven gratis proefkaarten</a>. Meet drie keer hoe lang een extra order je drukste werkplek bezet.</p><a href="https://brightkitchen.nl/pos/bezorgmerk-berekenen/">Reken een bezorgmerk door</a></article>
       </div>
     </section>
     <section class="en" id="english" lang="en">
@@ -113,5 +167,44 @@
     </section>
   </main>
   <footer><span>Bright Kitchen</span><nav aria-label="Meer informatie"><a href="https://brightkitchen.nl/pos/tools/">Alle gratis tools</a><a href="https://brightkitchen.nl/">Over de bezorgmerken</a></nav></footer>
+  <script>
+    (() => {
+      const byId = id => document.getElementById(id);
+      const fields = ['dish','minimum','delivery','budget'].map(byId);
+      const currency = new Intl.NumberFormat('nl-NL',{style:'currency',currency:'EUR'});
+      const euro = cents => currency.format(cents/100);
+      function price(field) {
+        const match = /^(\d{1,5})(?:[,.](\d{1,2}))?$/.exec(field.value.trim());
+        const value = match ? 100*Number(match[1])+Number((match[2]||'').padEnd(2,'0')) : NaN;
+        const ok = value>=0 && (field.id!=='dish'||value>0);
+        field.setAttribute('aria-invalid',String(!ok));
+        return ok ? value : NaN;
+      }
+      function calculate(example) {
+        const [dish,min,delivery,budget] = fields.map(price);
+        const extra = Math.max(0,min-dish);
+        const total = dish+extra+delivery;
+        const left = budget-total;
+        if(!Number.isFinite(left)){
+          byId('heading').textContent = 'Controleer je invoer';
+          byId('total').textContent = '';
+          byId('top-up').textContent = 'Gebruik bedragen van € 0 tot € 99.999,99 met maximaal twee decimalen. Het gerecht kost minstens € 0,01.';
+          byId('gap').textContent = '';
+          return;
+        }
+        byId('heading').textContent = example?'Voorbeeld · minimaal te betalen':'Minimaal te betalen';
+        byId('total').textContent = euro(total);
+        byId('top-up').textContent = extra?'Minstens '+euro(extra)+' bijbestellen om je minimum te halen.':'Je gast haalt het minimum al met dit gerecht.';
+        byId('gap').textContent = left<0?'Dat is '+euro(-left)+' boven het budget.':left>0?'Er blijft '+euro(left)+' van het budget over.':'Dat past precies binnen het budget.';
+      }
+      fields.forEach(field=>field.addEventListener('input',()=>calculate(false)));
+      byId('reset').addEventListener('click',()=>{
+        fields.forEach(field=>{field.value=field.defaultValue});
+        calculate(true);
+      });
+      calculate(true);
+      document.querySelector('.basket-fields').hidden=false;
+    })();
+  </script>
 </body>
 </html>

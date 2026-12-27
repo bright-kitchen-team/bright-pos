@@ -8,7 +8,9 @@
     "maaltijdbezorging",
     "bezorgkosten",
     "minimum bestelbedrag",
-    "Nederland"
+    "Nederland",
+    "bestelbudget",
+    "bezorgrestaurant"
   ],
   "sources": [
     {
@@ -22,6 +24,14 @@
     {
       "title": "Bright Kitchen · meetmethode",
       "path": "https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#methode"
+    },
+    {
+      "title": "Bright Kitchen · bestelbudget inclusief bezorging",
+      "path": "https://brightkitchen.nl/pos/bezorgkosten-vergelijken/bestelbudget-met-bezorgkosten-2026-12-20.csv"
+    },
+    {
+      "title": "Bright Kitchen · berekening per vermelding",
+      "path": "https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#budget-methode"
     }
   ],
   "resources": [
@@ -344,6 +354,103 @@
         "primaryKey": [
           "peildatum",
           "gebied"
+        ]
+      }
+    },
+    {
+      "name": "bestelbudget",
+      "title": "Vijf budgetten per gebied, met en zonder bezorgkosten",
+      "description": "Eén rij per budget en plaats of hele steekproef. Tel de overlappende budgetten en het totaal afzonderlijk. Servicekosten, specifieke gerechten en acties blijven buiten de berekening.",
+      "path": "data/bestelbudget.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 28098,
+      "hash": "sha256:5bdd316c710ca0934ce87d5c7af6fa396cafeada6d8c6434b99fb01e92b59b06",
+      "schema": {
+        "fields": [
+          {
+            "name": "peildatum",
+            "type": "date",
+            "description": "Lokale meetdatum in Nederland.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "gebied",
+            "type": "string",
+            "description": "Plaats van de aanbieder of de hele steekproef.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "vermeldingen",
+            "type": "integer",
+            "description": "Aantal afzonderlijke platformvermeldingen.",
+            "constraints": {
+              "required": true,
+              "minimum": 1
+            }
+          },
+          {
+            "name": "budget_cent",
+            "type": "integer",
+            "description": "Budget in eurocenten voor gerechten en bezorging.",
+            "constraints": {
+              "required": true,
+              "minimum": 0,
+              "enum": [
+                1000,
+                1250,
+                1500,
+                2000,
+                2500
+              ]
+            }
+          },
+          {
+            "name": "minimum_past",
+            "type": "integer",
+            "description": "Aantal vermeldingen met een bestelminimum tot en met het budget.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "inclusief_bezorgkosten_past",
+            "type": "integer",
+            "description": "Aantal vermeldingen waarvan het minimum plus de bezorgkosten binnen het budget blijft.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "boven_budget_door_bezorgkosten",
+            "type": "integer",
+            "description": "Aantal vermeldingen waarbij het minimum past en de bezorgkosten het totaal boven het budget brengen.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "bron",
+            "type": "string",
+            "description": "Link naar de vergelijking en methode op brightkitchen.nl.",
+            "constraints": {
+              "required": true
+            },
+            "format": "uri"
+          }
+        ],
+        "primaryKey": [
+          "peildatum",
+          "gebied",
+          "budget_cent"
         ]
       }
     }
