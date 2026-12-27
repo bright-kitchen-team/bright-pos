@@ -99,6 +99,8 @@ Bright Kitchen, [Bezorgkosten en minimum bestelbedrag in Nederland, 20 december 
 
 Zoek op de inkooppagina eerst je leverancier. Je ziet per webshop of je moet inloggen, als gast kunt werken of zelf het aantal invult. Kies je leveranciers en ga in hetzelfde tabblad door naar de aanmelding van je restaurant. In de testversie van de POS kun je voor ondersteunde leveranciers producten koppelen en hun winkelwagens vullen. Je controleert de leverdatum en bevestigt in elke webshop.
 
+[Plak je eigen lijst uit Excel of WhatsApp](https://brightkitchen.nl/pos/inkooplijst-maken/#lijst-plakken). Controleer de aantallen per leverancier voordat je iets toevoegt. Probeer het met de [lunch voor 40 gasten](inkoop/#van-een-appje-naar-twee-bestellijsten). Je hebt geen account nodig om je lijst te maken.
+
 [Hoe werkt Inkopen en hoe begin je met je eigen lijst?](inkoop/)
 
 ## Zelf een bezorgdienst opzetten

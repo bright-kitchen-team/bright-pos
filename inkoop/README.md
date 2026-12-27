@@ -14,6 +14,23 @@
 
 [De film van 30 seconden](https://brightkitchen.nl/pos/demo/inkopen/) begint met zes verpakkingen. De kok neemt een extra doos friet, een extra pak cheddar en één pak bakjes minder. [Open die zeven verpakkingen](https://brightkitchen.nl/pos/inkooplijst-maken/#uit-de-video). Voeg nu zelf een doos friet toe. Bij QSTA staan vijf dozen, bij Bay Leaf twee pakken en bij TakeAware één pak. Je kunt de aantallen terugzetten met **−**.
 
+## Van een appje naar twee bestellijsten
+
+Voor de lunch heb je 40 broodjes, 2 kg kaas en 50 soepbekers nodig. Kopieer deze regels en [plak ze in Bright POS](https://brightkitchen.nl/pos/inkooplijst-maken/#lijst-plakken).
+
+```text
+Sligro:
+2 dozen Ciabatta van 20 stuks
+2 pakken Kaas van 1 kg
+
+TakeAware:
+1 pak Soepbekers van 50 stuks
+```
+
+Kies **Controleer lijst**. Er staan nu vijf verpakkingen op je lijst. Je ziet vier verpakkingen bij Sligro en één bij TakeAware. Tik op Kaas en verander het aantal in drie. Alleen het subtotaal van Sligro stijgt naar vijf. Controleer de aantallen en kies **3 artikelen toevoegen**. Er wordt niets besteld. De verpakkingen en producten zijn voorbeelden.
+
+Je kunt ook kolommen uit Excel kopiëren. Gebruik Artikel, Aantal en Leverancier. Heb je de inhoud per verpakking al in Excel? Neem ook Verpakking, Inhoud en Eenheid mee, inclusief de kopregel. Je houdt de gegevens in je tabblad. Bewaar je lijst vóór je het tabblad sluit.
+
 ## Je volgende bestelronde
 
 [Maak je eigen bestellijst](https://brightkitchen.nl/pos/inkooplijst-maken/#mijn-bestellijst) zonder account. Sla de lijst op voordat je het tabblad sluit. Open het bestand volgende week opnieuw. Je kunt de aantallen overnemen of op nul beginnen.

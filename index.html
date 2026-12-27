@@ -58,6 +58,13 @@
     #volgende-bestelling li::marker{font-weight:750;color:#006d94}
     #volgende-bestelling ol{padding-left:1.55em}
     #volgende-bestelling h3{margin:0}
+    #plaklijst{scroll-margin-top:16px}
+    #plaklijst h3{margin:0}
+    #plaklijst pre{margin:14px 0;padding:16px;background:#fff;border-left:4px solid #0094ae;font:500 1rem/1.55 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere;user-select:all;max-width:62ch}
+    #plaklijst button{font:inherit;font-weight:650;font-size:1rem;text-underline-offset:.2em}
+    #plaklijst small{font-size:.94rem}
+    #plaklijst [role="status"]:empty{display:none}
+    #plaklijst [role="status"]{color:#064b60;font-weight:660;margin:5px 0 0}
     .basket{padding-top:48px;scroll-margin-top:16px}
     .basket-shell{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:clamp(20px,4vw,48px)}
     .basket-fields{margin:10px 0}
@@ -171,6 +178,7 @@
       <nav class="order-lesson" aria-label="Inkopen uitproberen">
         <a class="cta" href="https://brightkitchen.nl/pos/inkooplijst-maken/#uit-de-video">Probeer de lijst uit de film</a>
         <a href="https://brightkitchen.nl/pos/demo/inkopen/">Bekijk de film van 30 seconden</a>
+        <a href="#plaklijst">Begin met een appje</a>
       </nav>
       <small>Gratis oefenen zonder account. De demo gebruikt voorbeelden en plaatst geen bestellingen.</small>
       <a class="order-demo" href="https://brightkitchen.nl/pos/inkooplijst-maken/#uit-de-video"><img width="1100" height="511" loading="lazy" src="inkoop/zeven-verpakkingen.png" alt="Open de demo met vier dozen bij QSTA, twee pakken bij Bay Leaf en één pak bij TakeAware"></a>
@@ -180,6 +188,23 @@
         <summary>Controleer je antwoord</summary>
         <p>QSTA gaat van vier naar vijf dozen. Je hebt nu vier dozen friet en één doos burgers. Bay Leaf blijft op twee pakken cheddar en TakeAware op één pak bakjes. Samen zijn dat acht verpakkingen.</p>
       </details>
+      <aside id="plaklijst" aria-labelledby="plaktitel">
+        <h3 id="plaktitel">Van een appje naar twee bestellijsten</h3>
+        <p>Je collega appt de inkoop voor 40 lunchgasten. Kopieer het voorbeeld, plak het in Bright POS en kies <strong>Controleer lijst</strong>. Hoeveel verpakkingen zie je per leverancier?</p>
+        <pre id="lunchregels" aria-label="Voorbeeld voor de lunch">Sligro:
+2 dozen Ciabatta van 20 stuks
+2 pakken Kaas van 1 kg
+
+TakeAware:
+1 pak Soepbekers van 50 stuks</pre>
+        <nav class="order-lesson" aria-label="Lunchlijst uitproberen">
+          <button type="button" id="kopieer-lunch" hidden>Kopieer het voorbeeld</button>
+          <a class="cta" href="https://brightkitchen.nl/pos/inkooplijst-maken/#lijst-plakken">Plak je lijst in Bright POS</a>
+        </nav>
+        <p id="kopieer-resultaat" role="status"></p>
+        <small>Je ziet vier verpakkingen bij Sligro en één bij TakeAware. Tik op Kaas en verander het aantal in drie. Alleen Sligro gaat naar vijf. Dit is een oefening zonder account. Je bestelt niets.</small>
+        <p>Heb je de lijst al in Excel? Kopieer de kolommen Artikel, Aantal en Leverancier. Voor losse stuks kun je ook één regel per artikel gebruiken, zoals ‘2x Melk’.</p>
+      </aside>
       <aside aria-label="Je eigen leveranciers instellen">
         <h3>Voor je eigen restaurant</h3>
         <p><a href="https://brightkitchen.nl/pos/inkooplijst-maken/#leverancier-checken">Zoek je eigen leveranciers</a> en bekijk wat er al werkt. Bij 19 van de 48 webshops kon de testversie een verpakking toevoegen en het aantal controleren. Dat lukte bij 11 na inloggen en bij 8 als gast.</p>
@@ -250,6 +275,19 @@
   <script>
     (() => {
       const byId = id => document.getElementById(id);
+      const lunch = byId('kopieer-lunch');
+      if (navigator.clipboard?.writeText) {
+        lunch.hidden = false;
+        lunch.addEventListener('click',async () => {
+          const note = byId('kopieer-resultaat');
+          try {
+            await navigator.clipboard.writeText(byId('lunchregels').textContent);
+            note.textContent = 'Gekopieerd. Open Bright POS en plak het voorbeeld in het veld ‘Je artikelregels’.';
+          } catch {
+            note.textContent = 'Selecteer en kopieer de tekst boven de knop. Plak die daarna in Bright POS.';
+          }
+        });
+      }
       const fields = ['dish','minimum','delivery','budget'].map(byId);
       const currency = new Intl.NumberFormat('nl-NL',{style:'currency',currency:'EUR'});
       const euro = cents => currency.format(cents/100);
