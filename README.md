@@ -97,7 +97,7 @@ Bright Kitchen, [Bezorgkosten en minimum bestelbedrag in Nederland, 20 december 
 
 **Probeer één extra doos friet.** Druk bij friet op **+** en kies **Bekijk winkelwagens**. Je ziet nu bij QSTA vier dozen friet en één doos burgers. De twee pakken cheddar en het pak bakjes bij de andere leveranciers blijven gelijk.
 
-Kies ‘Inkoop instellen’ voor de aanmelding van je restaurant. In de testversie van de POS kun je voor ondersteunde leveranciers producten koppelen en hun winkelwagens vullen. Je controleert de leverdatum en bevestigt in elke webshop.
+Zoek op de inkooppagina eerst je leverancier. Je ziet per webshop of je moet inloggen, als gast kunt werken of zelf het aantal invult. Kies je leveranciers en ga in hetzelfde tabblad door naar de aanmelding van je restaurant. In de testversie van de POS kun je voor ondersteunde leveranciers producten koppelen en hun winkelwagens vullen. Je controleert de leverdatum en bevestigt in elke webshop.
 
 [Hoe werkt Inkopen en hoe begin je met je eigen lijst?](inkoop/)
 

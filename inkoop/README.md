@@ -16,8 +16,10 @@
 
 ## Je leveranciers instellen
 
-1. Kies **Inkoop instellen** in de demo en meld je aan bij Bright POS. Kies de vestiging waarvoor je inkoopt.
-2. Kies je webshops bij **Mijn leveranciers**. Open ze één voor één en gebruik het account van die vestiging bij de leverancier. Houd Bright POS open. De keuzes op de webpagina zijn tijdelijk.
+Zoek vóór het inloggen op de inkooppagina naar je leverancier. De lijst van 48 webshops laat per leverancier zien welke stap in de testversie is gecontroleerd. Bij 11 webshops is een verpakking toegevoegd en het nieuwe aantal bevestigd na inloggen, bij 8 als gast. Bij andere leveranciers open je bijvoorbeeld het product en pas je de hoeveelheid zelf aan.
+
+1. Selecteer je leveranciers en meld je in hetzelfde tabblad aan bij Bright POS. Kies de vestiging waarvoor je inkoopt.
+2. Open je webshops onder **Mijn leveranciers**. Gebruik waar nodig het eigen account van die vestiging. De keuze in de browser is tijdelijk en verdwijnt als je de pagina vernieuwt, uitlogt of van vestiging wisselt.
 3. Heb je toegang tot de testversie? Ga in Bright POS naar **BK → Inkopen**. Werk je met een merk, ga dan via **BK → Inkooplijst → Inkopen**.
 4. Koppel elk product aan het juiste artikel en de juiste verpakkingsgrootte. Controleer je bezorgaccount, vestiging en leverdatum. De mogelijkheden verschillen per leverancier.
 5. Bij ondersteunde webshops werk je de aantallen bij vanuit de POS. Open de winkelwagens en controleer per leverancier de prijs, hoeveelheid en bezorgdag. Je bevestigt en betaalt in de webshop van die leverancier.
