@@ -18,6 +18,8 @@
 
 [Maak je eigen bestellijst](https://brightkitchen.nl/pos/inkooplijst-maken/#mijn-bestellijst) zonder account. Sla de lijst op voordat je het tabblad sluit. Open het bestand volgende week opnieuw. Je kunt de aantallen overnemen of op nul beginnen.
 
+Je hebt deze week 50 extra pizzadozen nodig. [Open de proefbestelling](https://brightkitchen.nl/pos/inkooplijst-maken/#proefbestelling) en neem de bestelaantallen over. Tik bij pizzadozen op **+**. Controleer of alleen de bestelling bij TakeAware verandert. [In deze video van 30 seconden](https://brightkitchen.nl/pos/demo/bestellijst/) zie je de hele bestelronde.
+
 Met de [proefbestelling voor twee leveranciers](Proefbestelling.json) kun je eerst oefenen. Download het bestand en kies in Mijn bestellijst voor ‘Lijst openen’. Je ziet vier verpakkingen. Neem de aantallen over en tik bij pizzadozen op **+**. Bij TakeAware heb je nu twee pakken van 50 nodig. Bij QSTA blijven de twee zakken mozzarella en de fles tomatensaus staan. De voorbeelden plaatsen geen bestelling.
 
 ## Oefen met je team
