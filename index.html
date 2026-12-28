@@ -58,7 +58,13 @@
     #volgende-bestelling li::marker{font-weight:750;color:#006d94}
     #volgende-bestelling ol{padding-left:1.55em}
     #volgende-bestelling h3{margin:0}
-    #plaklijst{scroll-margin-top:16px}
+    #plaklijst,#kiloprijs{scroll-margin-top:16px}
+    #kiloprijs{margin-block:28px;padding-block:22px;border-block:1px solid #ccdce8}
+    #kiloprijs h3{margin:0}
+    #kiloprijs :is(ul,p){max-width:70ch}
+    #kiloprijs ul{padding-left:1.35em}
+    #kiloprijs li{margin-block:6px}
+    #kiloprijs small{display:block;margin-top:8px}
     #plaklijst h3{margin:0}
     #plaklijst pre{margin:14px 0;padding:16px;background:#fff;border-left:4px solid #0094ae;font:500 1rem/1.55 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere;user-select:all;max-width:62ch}
     #plaklijst button{font:inherit;font-weight:650;font-size:1rem;text-underline-offset:.2em}
@@ -205,6 +211,24 @@ TakeAware:
         <small>Je ziet vier verpakkingen bij Sligro en één bij TakeAware. Tik op Kaas en verander het aantal in drie. Alleen Sligro gaat naar vijf. Dit is een oefening zonder account. Je bestelt niets.</small>
         <p>Heb je de lijst al in Excel? Kopieer de kolommen Artikel, Aantal en Leverancier. Voor losse stuks kun je ook één regel per artikel gebruiken, zoals ‘2x Melk’.</p>
       </aside>
+      <section id="kiloprijs" aria-labelledby="kaasvraag">
+        <h3 id="kaasvraag">Mozzarella voor 24 pizza’s. Welke zakken bestel je?</h3>
+        <p>Reken met 125 gram per pizza. Dan heb je 3 kg nodig. In dit voorbeeld kost een zak van 500 gram € 4 en een zak van 2,5 kg € 17,50. De grote zak is per kilo een euro goedkoper.</p>
+        <ul>
+          <li>Zes kleine zakken kosten € 24. Je hebt precies genoeg.</li>
+          <li>Twee grote zakken kosten € 35. Je houdt 2 kg over.</li>
+          <li><strong>Eén grote en één kleine zak kosten samen € 21,50.</strong> Je houdt niets over.</li>
+        </ul>
+        <details>
+          <summary>En als je 40 pizza’s verwacht?</summary>
+          <p>Voor 5 kg betaal je met twee grote zakken € 35 en met tien kleine € 40. Houd rekening met de houdbaarheid en eventuele bezorgkosten.</p>
+        </details>
+        <nav class="order-lesson" aria-label="Verpakkingen vergelijken">
+          <a class="cta" href="https://brightkitchen.nl/pos/prijs-per-kilo-berekenen/">Bereken je eigen kiloprijs</a>
+          <a href="https://brightkitchen.nl/pos/prijs-per-kilo-berekenen/inkoopprijzen-vergelijken.xlsx">Vergelijk 25 producten in Excel</a>
+        </nav>
+        <small>Het werkblad vergelijkt twee formaten apart. De online rekentool bekijkt ook combinaties en bezorgkosten.</small>
+      </section>
       <aside aria-label="Je eigen leveranciers instellen">
         <h3>Voor je eigen restaurant</h3>
         <p><a href="https://brightkitchen.nl/pos/inkooplijst-maken/#leverancier-checken">Zoek je eigen leveranciers</a> en bekijk wat er al werkt. Bij 19 van de 48 webshops kon de testversie een verpakking toevoegen en het aantal controleren. Dat lukte bij 11 na inloggen en bij 8 als gast.</p>

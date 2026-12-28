@@ -31,6 +31,22 @@ Kies **Controleer lijst**. Er staan nu vijf verpakkingen op je lijst. Je ziet vi
 
 Je kunt ook kolommen uit Excel kopiëren. Gebruik Artikel, Aantal en Leverancier. Heb je de inhoud per verpakking al in Excel? Neem ook Verpakking, Inhoud en Eenheid mee, inclusief de kopregel. Je houdt de gegevens in je tabblad. Bewaar je lijst vóór je het tabblad sluit.
 
+## Vergelijk verpakkingen voor je bestelt
+
+Stel dat je voor 24 pizza’s 3 kg mozzarella nodig hebt. Een zak van 500 gram kost € 4 en een zak van 2,5 kg kost € 17,50.
+
+| Verpakkingen | Bedrag | Over |
+|:--|--:|--:|
+| 6 kleine zakken | € 24,00 | 0 kg |
+| 2 grote zakken | € 35,00 | 2 kg |
+| 1 grote en 1 kleine zak | € 21,50 | 0 kg |
+
+1. [Bereken de prijs per kilo, liter of stuk](https://brightkitchen.nl/pos/prijs-per-kilo-berekenen/) met je eigen prijzen en de benodigde hoeveelheid. Tel per leverancier alleen de extra bezorgkosten mee.
+2. Kies een combinatie en klik op **Zet klaar in Inkopen**. Vul in hetzelfde tabblad de naam van het artikel en de leverancier per verpakking in.
+3. Bevestig de regels en controleer je lijst. Je hebt nog niets besteld.
+
+[Download het Excel-bestand voor 25 artikelen](https://brightkitchen.nl/pos/prijs-per-kilo-berekenen/inkoopprijzen-vergelijken.xlsx) voor een overzicht van de twee formaten apart. De webversie rekent ook de combinatie door.
+
 ## Je volgende bestelronde
 
 [Maak je eigen bestellijst](https://brightkitchen.nl/pos/inkooplijst-maken/#mijn-bestellijst) zonder account. Sla de lijst op voordat je het tabblad sluit. Open het bestand volgende week opnieuw. Je kunt de aantallen overnemen of op nul beginnen.

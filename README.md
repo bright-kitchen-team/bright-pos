@@ -103,6 +103,12 @@ Zoek op de inkooppagina eerst je leverancier. Je ziet per webshop of je moet inl
 
 [Hoe werkt Inkopen en hoe begin je met je eigen lijst?](inkoop/)
 
+### Wanneer is een grotere zak voordeliger?
+
+Voor 24 pizza’s met 125 gram mozzarella heb je 3 kg nodig. Eén grote en één kleine zak kosten in ons [rekenvoorbeeld voor de pizzeria](https://bright-kitchen-team.github.io/bright-pos/#kiloprijs) samen € 21,50. Voor 40 pizza’s zijn twee grote zakken voordeliger.
+
+[Vergelijk je eigen verpakkingen per kilo, liter of stuk](https://brightkitchen.nl/pos/prijs-per-kilo-berekenen/). Je kunt de aantallen daarna in je eigen inkooplijst overnemen.
+
 ## Zelf een bezorgdienst opzetten
 
 Bereken [wat je per gerecht overhoudt bij afhalen, zelf bezorgen en platformbezorging](https://brightkitchen.nl/pos/foodcost-berekenen/). Gebruik daarna de [afdrukbare checklist voor je eerste bezorgdienst](https://bright-kitchen-team.github.io/bright-pos/) of [probeer de Bright POS-demo](https://brightkitchen.nl/pos/#demo) zonder installatie.
