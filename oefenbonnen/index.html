@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vier oefenbonnen voor bezorgrestaurants | Bright POS</title>
+  <meta name="description" content="Test je team met vier gratis oefenbonnen. Oefen bestellen, afrekenen, bezorgritten combineren en je weekkosten vergelijken. Speel op je telefoon of druk één A4 af.">
+  <link rel="canonical" href="https://bright-kitchen-team.github.io/bright-pos/oefenbonnen/">
+  <meta property="og:url" content="https://bright-kitchen-team.github.io/bright-pos/oefenbonnen/">
+  <meta property="og:title" content="Wie moet nog betalen? Vier oefenbonnen voor de bezorgdienst">
+  <meta property="og:description" content="Train je team gratis met vier keuzes uit een drukke dienst. Speel op je telefoon of pak het werkblad erbij.">
+  <meta property="og:locale" content="nl_NL">
+  <meta property="og:type" content="website">
+  <style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{color:#102231;background:#f8f6ef;--blue:#065b74;--dark:#102231;--teal:#7ee6d7;--line:#cbd6d6;font:17px/1.53 system-ui,-apple-system,sans-serif}
+body,ul,ol,h1,h2,h3,p{margin:0}
+body{overflow-wrap:anywhere}
+header,footer,main{max-width:1076px;margin:auto;padding-inline:clamp(16px,5vw,56px)}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+header,footer{padding-block:21px}
+header{border-bottom:1px solid var(--line);font-size:.93rem}
+header b{font-size:1.26rem;letter-spacing:-.05em}
+header b span,.meta{color:var(--blue)}
+.intro{padding:clamp(28px,5vw,62px) 0 25px;display:grid;grid-template-columns:1fr 240px;align-items:end;gap:22px}
+.meta,.num,.label{font-weight:775;font-size:.81rem;letter-spacing:.065em;text-transform:uppercase}
+h1,h2,h3,.status b{letter-spacing:-.04em;line-height:1.1;text-wrap:balance}
+h1{max-width:17ch;font-size:clamp(2.26rem,5.1vw,3.8rem);margin-block:12px 18px}
+h2{font-size:clamp(1.46rem,3.4vw,2rem)}
+a{color:var(--blue);font-weight:680;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+button,input{font:inherit}
+button,summary,label,.act{cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid #006f90;outline-offset:3px}
+.status{background:var(--dark);padding:21px;border-radius:17px;color:white}
+.status b{font-size:1.76rem;display:block;margin-bottom:8px}
+.status button{background:transparent;color:var(--teal);border:0;padding:0;text-decoration:underline;text-underline-offset:4px;font-size:.92rem;font-weight:650}
+progress{accent-color:var(--teal);width:100%;height:15px}
+progress::-webkit-progress-bar{background:#365668;border-radius:5px}
+progress::-webkit-progress-value{background:var(--teal);border-radius:5px}
+.jump{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:22px}
+.jump a{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;background:white;border-radius:42px;border:1px solid #aebebe;font-size:.9rem;min-height:44px;padding:4px 17px}
+.jump a:hover,.jump a[data-done]{background:#d6f7ee;color:#085843}
+article{background:white;border:1px solid #d5dddd;border-radius:22px;display:grid;grid-template-columns:34% 1fr;gap:clamp(18px,4vw,40px);padding:clamp(16px,3.4vw,36px);margin-bottom:20px;scroll-margin-top:14px}
+.num{display:inline-block;color:var(--blue);margin-bottom:10px}
+.slip{align-self:start;position:relative;padding:20px 17px 26px;background:#eef3f6;color:#102637;font:550 .9rem/1.52 ui-monospace,SFMono-Regular,Consolas,monospace;font-variant-numeric:tabular-nums}
+.slip strong{display:block;font-size:1.23rem;letter-spacing:-.035em;margin:8px 0}
+.slip .row{align-items:flex-start;gap:3px 9px;margin-block:6px}
+.slip .row span:last-child{margin-left:auto}
+.slip .row.indent{font-size:.83rem;margin-left:10px;color:#2e4355}
+.slip:after{content:'';position:absolute;inset:auto 0 0;height:9px;background:linear-gradient(45deg,white 33%,transparent 34%),linear-gradient(-45deg,white 33%,transparent 34%);background-size:16px 10px}
+.slip .label{display:flex;justify-content:space-between;gap:8px;border-bottom:1px dashed #7e9ba8;padding-bottom:8px}
+.question p{margin-block:13px}
+fieldset{padding:0;margin:20px 0 4px;border:0;min-width:0}
+legend,summary{font-weight:740;padding:0}
+legend{margin-bottom:12px;line-height:1.33}
+label{display:flex;align-items:center;line-height:1.35;gap:11px;border:1px solid #afc0c8;padding:11px 14px;border-radius:10px;margin-bottom:8px}
+label:has(:checked){background:#e5f6fb;border:2px solid #036a89;padding:10px 13px}
+input{accent-color:#036c8d;flex:0 0 auto;width:19px;height:19px;margin:0}
+summary{padding-block:10px;color:var(--blue)}
+.response:not(:empty){border-radius:10px;background:#fff0d6;color:#663810;padding:12px 15px;margin-top:12px;font-weight:640}
+.is-right .response{color:#115840;background:#def6eb}
+.act{display:inline-flex;align-items:center;gap:10px}
+.act:after{content:"↗";font-weight:680}
+.practice{color:#405868;font-size:.95rem;margin-bottom:0!important;border-top:1px solid #e0e9ed;padding-top:16px}
+.sources{font-size:.9rem;color:#364f5c;max-width:82ch}
+.sources p{margin:9px 0}
+footer{padding-block:30px 45px}
+.sheet{display:none}
+.finish{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 25px;padding:20px 24px;border-radius:20px;background:#d6f7ee;color:#124c40}
+.finish button{border:0;background:#11263b;color:white;border-radius:12px;padding:10px 20px;font-weight:650}
+.finish b{display:block;font-size:1.24rem;letter-spacing:-.03em}
+.finish p{margin-block:6px;max-width:49ch}
+.status a{color:white;display:inline-flex;align-items:center;min-height:44px;font-size:.88rem}
+@media(max-width:829px){.status a{grid-column:1/-1;min-height:36px}}
+@media(max-width:829px){.intro{grid-template-columns:auto}.status{padding:14px 18px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px 12px}.status progress{grid-row:2;grid-column:1/-1}.status b{font-size:1.2rem;margin:0}article{grid-template-columns:1fr}.slip{font-size:.96rem}.slip strong{font-size:1.11rem}.jump a{padding:3px 12px}}
+@media(max-width:430px){.jump{display:grid;grid-template-columns:1fr 1fr;gap:8px}.jump a{font-size:.85rem;padding-inline:8px}.slip{padding:15px 11px 23px;font-size:.85rem}.slip .row.indent{font-size:.79rem}.question p,label{font-size:.95rem}header{font-size:.88rem}.status button{font-size:.8rem}}
+@media print{
+  @page{size:A4 portrait;margin:13mm}
+  :root{font:10.7pt/1.28 Arial,sans-serif;color:#111;background:white}
+  header,.status,.finish,.jump,footer,.practice,.act,details,.response,.sources,button,.intro p{display:none!important}
+  main,.intro,article,.sheet{display:block;padding:0;margin:0}
+  h1{max-width:none;font-size:20pt;margin:5px 0 8px}
+  h2{font-size:13pt}.num{display:none}
+  article{display:grid;grid-template-columns:33% 1fr;border:none;gap:14pt;border-radius:0;border-top:1pt solid #000;padding:9pt 0 8pt;break-inside:avoid}
+  .slip{padding:0 6pt 0 0;background:white;font-size:8.8pt;line-height:1.2;font-family:"Courier New",monospace;font-weight:600}
+  .slip .row.indent{font-weight:500}
+  .slip .label,.slip .row.indent{font-size:8pt}.slip:after{display:none}
+  .slip strong{font-size:11pt;margin:4pt 0}.slip .row{margin:4pt 0}
+  .question p{margin:4pt 0}
+  fieldset,legend{margin:5pt 0}
+  label,label:has(:checked){min-height:0;border:0;padding:1pt 0;margin:0;gap:5pt;background:white}
+  input{appearance:none;border:1pt solid #000;border-radius:50%;height:9pt;width:9pt;background:white}
+  .sheet{margin:0 0 10pt;font-size:9.5pt}
+  .sheet.end{display:flex;align-items:center;gap:11pt;border-top:1pt solid #000;padding-top:6pt;break-inside:avoid}
+  .end svg{width:26mm;height:26mm;flex:none}
+}
+  </style>
+</head>
+<body>
+  <header><b>Bright <span>POS</span></b><a href="../">Naar de checklist</a></header>
+  <main>
+    <div class="intro">
+      <div>
+        <div class="meta">Training voor bezorgrestaurants</div>
+        <h1>Vier bonnen voor de spits</h1>
+        <p>Lees om de beurt een bon voor. Laat je collega de keuze maken en controleer die samen in de demo. De voorbeelden staan los van elkaar. Je bestelt en betaalt niets.</p>
+      </div>
+      <div class="status" hidden>
+        <b id="score" aria-live="polite">0 van 4 goed</b>
+        <progress value="0" max="4" aria-label="Goed beantwoord"></progress>
+        <button type="button" id="print">Print werkblad</button>
+        <a href="oefenbonnen.pdf" download>Download als pdf</a>
+      </div>
+    </div>
+    <p class="sheet">Lees elke bon voor en omcirkel samen één antwoord. Gebruik deze vier losse voorbeelden zonder echte orders te plaatsen.</p>
+    <nav class="jump" aria-label="Oefenbonnen">
+      <a href="#ronde-1">1. Bestelsite</a>
+      <a href="#ronde-2">2. Kassa</a>
+      <a href="#ronde-3">3. Bezorging</a>
+      <a href="#ronde-4">4. Afrekening</a>
+    </nav>
+    <form autocomplete="off">
+    <article id="ronde-1" aria-labelledby="titel-1">
+      <div class="slip">
+        <div class="label"><span>Bon 01</span><span>17.55</span></div>
+        <strong>Snackbar</strong>
+        <div class="row"><span>2 × grote friet</span><span>€ 11,00</span></div>
+        <div class="row"><span>2 × mayonaise</span><span>€ 1,50</span></div>
+        <div class="row"><span>Bezorgen</span><span>€ 2,50</span></div>
+        <div class="row"><span>Servicekosten</span><span>€ 0,59</span></div>
+      </div>
+      <div class="question">
+        <span class="num">01 / Bestelsite</span>
+        <h2 id="titel-1">Kan de bestelling de deur uit?</h2>
+        <p>Voor bezorging moet de gast voor minstens € 12,50 aan eten bestellen. De saus telt mee.</p>
+        <fieldset data-answer="2">
+          <legend>Hoeveel rekent de gast af?</legend>
+          <label><input type="radio" name="keuze-1" value="0">Te weinig om te bezorgen</label>
+          <label><input type="radio" name="keuze-1" value="1">€ 15,00</label>
+          <label><input type="radio" name="keuze-1" value="2">€ 15,59</label>
+        </fieldset>
+        <div class="response" role="status" aria-atomic="true"></div>
+        <details>
+          <summary>Bekijk de uitleg</summary>
+          <p>Met de twee porties saus komt de gast precies op het minimum. Tel daarna € 2,50 voor de rit en € 0,59 servicekosten bij het eten op.</p>
+        </details>
+        <p class="practice">Kies Bezorgen met mayonaise. Kijk wat er bij één portie gebeurt en verhoog het aantal naar twee.</p>
+        <a class="act" href="https://brightkitchen.nl/pos/eigen-bestelsite/#proefbestelling-snackbar" target="_blank" rel="noopener">Probeer de bestelsite als gast</a>
+      </div>
+    </article>
+    <article id="ronde-2" aria-labelledby="titel-2">
+      <div class="slip">
+        <div class="label"><span>Bon 02</span><span>18.02</span></div>
+        <strong>Pizzeria</strong>
+        <div class="row"><span>BK-402 · aan de balie</span><span>€ 27,00</span></div>
+        <div class="row indent"><span>1e · extra mozzarella</span><span>in punten</span></div>
+        <div class="row indent"><span>2e · standaard</span><span></span></div>
+        <div class="row"><span>BK-403 · al betaald</span><span>€ 27,59</span></div>
+        <div class="row indent"><span>1e · standaard</span><span></span></div>
+        <div class="row indent"><span>2e · extra mozzarella</span><span></span></div>
+      </div>
+      <div class="question">
+        <span class="num">02 / Kassa</span>
+        <h2 id="titel-2">Welke pizza krijgt extra kaas?</h2>
+        <p>Er komen tegelijk twee bonnen binnen. Beide gasten bestellen twee margherita’s. De online order wordt om 18.30 uur afgehaald.</p>
+        <fieldset data-answer="0">
+          <legend>Welke pizza snijd je voor en waar reken je af?</legend>
+          <label><input type="radio" name="keuze-2" value="0">De eerste van BK-402, € 27 aan de balie</label>
+          <label><input type="radio" name="keuze-2" value="1">De tweede van BK-403, € 27,59 bij afhalen</label>
+          <label><input type="radio" name="keuze-2" value="2">Beide met extra kaas, beide betaald</label>
+        </fieldset>
+        <div class="response" role="status" aria-atomic="true"></div>
+        <details>
+          <summary>Bekijk de uitleg</summary>
+          <p>Alleen de eerste pizza op BK-402 is voorgesneden en heeft extra mozzarella. De bestelling via de website is al betaald. Daar zit de extra kaas op de tweede pizza.</p>
+        </details>
+        <p class="practice">Laat de eerste pizza voorgesneden en voeg nog een gewone margherita toe. Bekijk beide bonnen en zet alleen de balieorder op Gereed.</p>
+        <a class="act" href="https://brightkitchen.nl/pos/kassasysteem-pizzeria/#balie" target="_blank" rel="noopener">Leg de keukenbonnen naast elkaar</a>
+      </div>
+    </article>
+    <article id="ronde-3" aria-labelledby="titel-3">
+      <div class="slip">
+        <div class="label"><span>Bon 03</span><span>18.20</span></div>
+        <strong>Rit A → B</strong>
+        <div class="row"><span>Tas A klaar</span><span>nu</span></div>
+        <div class="row"><span>Tas B klaar</span><span>over 6 min</span></div>
+        <div class="row"><span>Van keuken naar A</span><span>11 min</span></div>
+        <div class="row"><span>Van A naar B</span><span>10 min</span></div>
+        <div class="row"><span>Beloofd aan A</span><span>18.35</span></div>
+        <div class="row"><span>Beloofd aan B</span><span>18.45</span></div>
+      </div>
+      <div class="question">
+        <span class="num">03 / Bezorging</span>
+        <h2 id="titel-3">Kunnen de twee tassen samen mee?</h2>
+        <p>Reken vanaf 18.20 uur. De tijden voor de ritten zijn inclusief parkeren en aanbellen. Je bezorger is nu vrij.</p>
+        <fieldset data-answer="1">
+          <legend>Hoe lang kun je maximaal wachten om beide tijden te halen?</legend>
+          <label><input type="radio" name="keuze-3" value="0">0 minuten</label>
+          <label><input type="radio" name="keuze-3" value="1">4 minuten</label>
+          <label><input type="radio" name="keuze-3" value="2">6 minuten</label>
+        </fieldset>
+        <div class="response" role="status" aria-atomic="true"></div>
+        <details>
+          <summary>Bekijk de uitleg</summary>
+          <p>Uiterlijk om 18.24 uur vertrekken. Dan is de bezorger om 18.35 uur bij A en om 18.45 uur bij B. Zes minuten wachten maakt beide orders twee minuten te laat. Geef A dus alvast mee.</p>
+        </details>
+        <p class="practice">Verander ‘Tas B klaar over’ van 6 naar 4 en dan naar 3 minuten. Kijk wanneer er ruimte ontstaat voor vertraging.</p>
+        <a class="act" href="https://brightkitchen.nl/pos/bezorgsoftware/#ritten-combineren" target="_blank" rel="noopener">Bereken de twee aankomsttijden</a>
+      </div>
+    </article>
+    <article id="ronde-4" aria-labelledby="titel-4">
+      <div class="slip">
+        <div class="label"><span>Bon 04</span><span>Einde week</span></div>
+        <strong>100 online orders</strong>
+        <div class="row"><span>Sitedish</span><span>€ 1 per dag</span></div>
+        <div class="row"><span>Per order</span><span>€ 0,30</span></div>
+        <div class="row"><span>Gast → Sitedish</span><span>€ 0,50</span></div>
+        <div class="row"><span>Bright POS</span><span>€ 0,29 per order</span></div>
+        <div class="row"><span>Mollie per betaling</span><span>€ 0,32</span></div>
+        <div class="row"><span>Gast → restaurant</span><span>€ 0,59</span></div>
+      </div>
+      <div class="question">
+        <span class="num">04 / Afrekening</span>
+        <h2 id="titel-4">Waar blijft de servicebijdrage?</h2>
+        <p>Neem zeven dagen en 100 iDEAL-betalingen via de eigen bestelsite. Alle bedragen staan op dezelfde btw-basis. Laat apparatuur en extra diensten buiten dit voorbeeld.</p>
+        <fieldset data-answer="1">
+          <legend>Welke nettokosten heeft het restaurant in deze rekenproef?</legend>
+          <label><input type="radio" name="keuze-4" value="0">Sitedish € 37 en Bright POS € 61</label>
+          <label><input type="radio" name="keuze-4" value="1">Sitedish € 37 en Bright POS € 2</label>
+          <label><input type="radio" name="keuze-4" value="2">Sitedish € 7 en Bright POS € 29</label>
+        </fieldset>
+        <div class="response" role="status" aria-atomic="true"></div>
+        <details>
+          <summary>Bekijk de uitleg</summary>
+          <p>Bij Sitedish betaal je € 7 plus € 30. De € 50 van de gasten gaat naar Sitedish. Bij Bright POS betaal je € 29 plus € 32 en ontvangt het restaurant € 59 van gasten. Zo blijft € 2 aan kosten over. De gast betaalt bij Bright POS € 0,09 meer per order.</p>
+        </details>
+        <p class="practice">Vul 100 bestellingen en 7 dagen in. Gebruik daarna je eigen betaalafspraak en eventuele extra kosten.</p>
+        <a class="act" href="https://brightkitchen.nl/pos/sitedish-alternatief/#maandkosten" target="_blank" rel="noopener">Vergelijk Sitedish en Bright POS</a>
+      </div>
+    </article>
+    </form>
+    <div class="sheet end">
+      <svg height="96" width="96" viewBox="0 0 41 41" role="img" aria-hidden="true"><path fill="#fff" d="M0,0 h41v41H0z" shape-rendering="crispEdges"></path><path fill="#000" d="M4 4h7v1H4zM12 4h2v1H12zM15 4h1v1H15zM18 4h1v1H18zM21 4h2v1H21zM30,4 h7v1H30zM4 5h1v1H4zM10 5h1v1H10zM12 5h1v1H12zM14 5h1v1H14zM16 5h1v1H16zM20 5h1v1H20zM23 5h1v1H23zM26 5h1v1H26zM28 5h1v1H28zM30 5h1v1H30zM36,5 h1v1H36zM4 6h1v1H4zM6 6h3v1H6zM10 6h1v1H10zM12 6h1v1H12zM14 6h5v1H14zM23 6h3v1H23zM28 6h1v1H28zM30 6h1v1H30zM32 6h3v1H32zM36,6 h1v1H36zM4 7h1v1H4zM6 7h3v1H6zM10 7h1v1H10zM13 7h1v1H13zM16 7h1v1H16zM18 7h1v1H18zM20 7h2v1H20zM24 7h2v1H24zM27 7h2v1H27zM30 7h1v1H30zM32 7h3v1H32zM36,7 h1v1H36zM4 8h1v1H4zM6 8h3v1H6zM10 8h1v1H10zM12 8h2v1H12zM15 8h4v1H15zM22 8h2v1H22zM25 8h2v1H25zM28 8h1v1H28zM30 8h1v1H30zM32 8h3v1H32zM36,8 h1v1H36zM4 9h1v1H4zM10 9h1v1H10zM15 9h1v1H15zM20 9h1v1H20zM27 9h2v1H27zM30 9h1v1H30zM36,9 h1v1H36zM4 10h7v1H4zM12 10h1v1H12zM14 10h1v1H14zM16 10h1v1H16zM18 10h1v1H18zM20 10h1v1H20zM22 10h1v1H22zM24 10h1v1H24zM26 10h1v1H26zM28 10h1v1H28zM30,10 h7v1H30zM17 11h1v1H17zM19 11h2v1H19zM22 11h1v1H22zM4 12h1v1H4zM7 12h7v1H7zM16 12h1v1H16zM18 12h1v1H18zM20 12h4v1H20zM26 12h1v1H26zM28 12h2v1H28zM32 12h1v1H32zM34,12 h3v1H34zM7 13h1v1H7zM9 13h1v1H9zM13 13h5v1H13zM19 13h1v1H19zM21 13h3v1H21zM26 13h2v1H26zM32 13h3v1H32zM5 14h3v1H5zM10 14h2v1H10zM13 14h2v1H13zM17 14h1v1H17zM19 14h1v1H19zM24 14h2v1H24zM27 14h1v1H27zM30 14h1v1H30zM32,14 h5v1H32zM4 15h1v1H4zM11 15h2v1H11zM14 15h4v1H14zM19 15h1v1H19zM21 15h2v1H21zM26 15h1v1H26zM30 15h2v1H30zM34 15h2v1H34zM7 16h4v1H7zM12 16h1v1H12zM17 16h1v1H17zM20 16h1v1H20zM24 16h1v1H24zM27 16h1v1H27zM30 16h2v1H30zM36,16 h1v1H36zM4 17h1v1H4zM7 17h1v1H7zM11 17h1v1H11zM14 17h1v1H14zM18 17h5v1H18zM25 17h1v1H25zM27 17h1v1H27zM31 17h1v1H31zM34 17h1v1H34zM4 18h3v1H4zM9 18h2v1H9zM12 18h1v1H12zM15 18h1v1H15zM17 18h1v1H17zM19 18h1v1H19zM23 18h3v1H23zM28 18h1v1H28zM30 18h1v1H30zM4 19h1v1H4zM6 19h3v1H6zM14 19h1v1H14zM17 19h2v1H17zM28 19h2v1H28zM31 19h1v1H31zM34 19h1v1H34zM36,19 h1v1H36zM6 20h1v1H6zM8 20h1v1H8zM10 20h4v1H10zM15 20h1v1H15zM19 20h1v1H19zM24 20h1v1H24zM26 20h1v1H26zM28 20h6v1H28zM4 21h1v1H4zM7 21h1v1H7zM11 21h3v1H11zM15 21h1v1H15zM19 21h3v1H19zM23 21h4v1H23zM30 21h1v1H30zM32 21h1v1H32zM34,21 h3v1H34zM5 22h1v1H5zM7 22h1v1H7zM9 22h3v1H9zM13 22h1v1H13zM17 22h3v1H17zM22 22h2v1H22zM27 22h1v1H27zM29 22h3v1H29zM33 22h2v1H33zM36,22 h1v1H36zM5 23h1v1H5zM14 23h2v1H14zM17 23h2v1H17zM20 23h1v1H20zM22 23h1v1H22zM24 23h1v1H24zM26 23h1v1H26zM28 23h2v1H28zM32,23 h5v1H32zM4 24h2v1H4zM7 24h1v1H7zM9 24h3v1H9zM13 24h5v1H13zM20 24h2v1H20zM23 24h1v1H23zM27 24h2v1H27zM31 24h1v1H31zM33 24h1v1H33zM35,24 h2v1H35zM4 25h5v1H4zM11 25h4v1H11zM17 25h3v1H17zM22 25h2v1H22zM25 25h1v1H25zM27 25h1v1H27zM32 25h2v1H32zM4 26h1v1H4zM6 26h1v1H6zM10 26h1v1H10zM12 26h2v1H12zM15 26h3v1H15zM19 26h1v1H19zM21 26h1v1H21zM27 26h1v1H27zM30 26h1v1H30zM32 26h2v1H32zM35,26 h2v1H35zM4 27h1v1H4zM6 27h2v1H6zM9 27h1v1H9zM13 27h1v1H13zM18 27h2v1H18zM21 27h4v1H21zM30 27h2v1H30zM34 27h2v1H34zM4 28h2v1H4zM9 28h2v1H9zM12 28h1v1H12zM15 28h4v1H15zM20 28h1v1H20zM24 28h1v1H24zM27 28h7v1H27zM12 29h1v1H12zM18 29h5v1H18zM28 29h1v1H28zM32 29h1v1H32zM34 29h2v1H34zM4 30h7v1H4zM12 30h1v1H12zM17 30h3v1H17zM21 30h1v1H21zM23 30h1v1H23zM26 30h3v1H26zM30 30h1v1H30zM32 30h1v1H32zM34 30h1v1H34zM4 31h1v1H4zM10 31h1v1H10zM12 31h1v1H12zM20 31h1v1H20zM27 31h2v1H27zM32 31h3v1H32zM36,31 h1v1H36zM4 32h1v1H4zM6 32h3v1H6zM10 32h1v1H10zM12 32h1v1H12zM15 32h1v1H15zM17 32h3v1H17zM24 32h1v1H24zM27 32h6v1H27zM35,32 h2v1H35zM4 33h1v1H4zM6 33h3v1H6zM10 33h1v1H10zM12 33h2v1H12zM15 33h1v1H15zM18 33h2v1H18zM21 33h7v1H21zM29 33h1v1H29zM31 33h1v1H31zM33 33h1v1H33zM35,33 h2v1H35zM4 34h1v1H4zM6 34h3v1H6zM10 34h1v1H10zM13 34h2v1H13zM17 34h1v1H17zM19 34h3v1H19zM23 34h1v1H23zM25 34h4v1H25zM31 34h2v1H31zM34,34 h3v1H34zM4 35h1v1H4zM10 35h1v1H10zM13 35h2v1H13zM17 35h1v1H17zM19 35h2v1H19zM26 35h1v1H26zM29 35h1v1H29zM31,35 h6v1H31zM4 36h7v1H4zM12 36h1v1H12zM15 36h4v1H15zM20 36h2v1H20zM24 36h1v1H24zM27 36h2v1H27zM31 36h2v1H31z" shape-rendering="crispEdges"></path></svg>
+      <p><b>Scan voor de uitleg en de demo’s</b><br>bright-kitchen-team.github.io/bright-pos/oefenbonnen/<br>Bright POS · 29 december 2026</p>
+    </div>
+    <div class="finish" hidden>
+      <div>
+        <b id="summary"></b>
+        <p>Wissel van rol of probeer de kassa samen met een bezorger.</p>
+        <a href="https://brightkitchen.nl/pos/bezorgsoftware/#proefrit">Start een proefrit</a>
+      </div>
+      <button type="button" id="restart">Begin opnieuw</button>
+    </div>
+    <section class="sources" aria-label="Over de voorbeelden">
+      <p>De oefeningen bij de vier bonnen openen in een nieuw tabblad. Je antwoorden blijven op deze pagina. Je hebt geen account nodig.</p>
+      <p>De eerste drie bonnen zijn fictief. De vierde gebruikt voorbeeldtarieven van 29 december 2026. Controleer je contract. Voor de betalingen rekenen we met het standaardtarief van Mollie voor iDEAL. De bedragen vergelijken alleen de genoemde kosten.</p>
+      <p>Bekijk de <a href="https://www.sitedish.nl/oplossingen/alternatief-voor-thuisbezorgd/">prijzen van Sitedish</a>, de <a href="https://intercom.help/sitedish-us/nl/articles/18557086-servicekosten-per-1-december-veelgestelde-vragen">uitleg over de bijdrage van de gast</a> en de tarieven van <a href="https://www.mollie.com/nl/pricing">Mollie</a> en <a href="https://brightkitchen.nl/pos/#kosten">Bright POS</a>.</p>
+    </section>
+  </main>
+  <footer>
+    <a href="../#checklist">Vijf controles vóór de dienst</a>
+    <a href="https://brightkitchen.nl/pos/tools/">Alle gratis restauranttools</a>
+  </footer>
+  <script>
+    (() => {
+      const blocks = Array.from(document.querySelectorAll('article'));
+      const status = document.querySelector('.status');
+      const score = document.getElementById('score');
+      const progress = status.querySelector('progress');
+      const links = document.querySelectorAll('.jump a');
+      const hints = [
+        'Tel ook de saus bij het eten op en neem beide toeslagen mee.',
+        'Let op het verschil tussen de balie en de al betaalde afhaalbestelling.',
+        'Trek van beide beloofde tijden de rit tot aan die deur af.',
+        'Trek alleen de bijdrage die het restaurant ontvangt van de kosten af.'
+      ];
+      function check() {
+        let good = 0, answered = 0;
+        blocks.forEach((block, i) => {
+          const field = block.querySelector('fieldset');
+          const selected = field.querySelector(':checked');
+          const correct = selected?.value === field.dataset.answer;
+          const message = block.querySelector('.response');
+          const reply = !selected ? '' : correct ? 'Goed. Bekijk de uitleg of probeer het in de demo.' : hints[i] + ' Kies nog eens.';
+          if (message.textContent !== reply) message.textContent = reply;
+          block.classList.toggle('is-right', correct);
+          links[i].toggleAttribute('data-done', correct);
+          if (correct) good++;
+          if (selected) answered++;
+        });
+        progress.value = good;
+        document.querySelector('.finish').hidden = answered < blocks.length;
+        document.getElementById('summary').textContent = good === blocks.length
+          ? 'Alle vier goed!' : good + ' van ' + blocks.length + ' goed';
+        score.textContent = good + ' van ' + blocks.length + ' goed';
+      }
+      document.querySelector('form').addEventListener('change', check);
+      window.addEventListener('pageshow', check);
+      document.getElementById('restart').addEventListener('click', () => {
+        document.querySelector('form').reset();
+        document.querySelectorAll('details').forEach(item => { item.open = false; });
+        check();
+        links[0].focus({preventScroll: true});
+        links[0].scrollIntoView({block:'start'});
+      });
+      document.getElementById('print').addEventListener('click', () => window.print());
+      status.hidden = false;
+      check();
+    })();
+  </script>
+</body>
+</html>

@@ -20,6 +20,31 @@ Bij **9.352 van de 13.443 vermeldingen (69,6%)** was het minimum plus de bezorgk
 
 We tellen het getoonde minimum en de bezorgkosten **van dezelfde vermelding** bij elkaar op. Een gast moet ook echt een combinatie van gerechten voor dat bedrag kunnen samenstellen. Servicekosten, kortingen en de precieze gerechten zijn buiten beschouwing gelaten. Met de [grafiek per plaats en de rekenmethode](https://brightkitchen.nl/pos/bezorgkosten-vergelijken/#bestelbudget) kun je ook € 10, € 12,50, € 20 of € 25 testen.
 
+## In welke plaats past een klein budget vaker?
+
+Bij € 10 is het aandeel passende vermeldingen in Rotterdam groter dan in Amsterdam. Bij € 15 draait dat om.
+
+| Budget inclusief bezorging | Amsterdam | Rotterdam |
+|:--|--:|--:|
+| [€ 10](https://brightkitchen.nl/pos/dark-kitchen/#vergelijk-amsterdam-met-rotterdam-1000) | 53 / 1.670 (3,2%) | 68 / 906 (7,5%) |
+| [€ 15](https://brightkitchen.nl/pos/dark-kitchen/#vergelijk-amsterdam-met-rotterdam-1500) | 1.437 / 1.670 (86,0%) | 741 / 906 (81,8%) |
+
+Bij **467 van de 990 plaatsparen** wisselde de volgorde als we van € 10 naar € 15 gingen. Dat zijn alle mogelijke combinaties van twee verschillende plaatsen, elk één keer. In 241 van die 467 gevallen was het verschil bij beide budgetten minimaal 3 procentpunt. Beperk je de vergelijking tot de 26 plaatsen met minstens 100 vermeldingen, dan wisselen 155 van de 325 paren. Een paar is geen onafhankelijke waarneming. Dezelfde plaats komt in meerdere vergelijkingen terug.
+
+Gebruik het getoonde minimum en de bezorgkosten om te toetsen of je menu aantrekkelijk geprijsd is voor een kleine bestelling. Dit is één momentopname van tarieven per vermelding. De uitkomst zegt niets over verkoopaantallen, de vraag naar een bezorgmerk of de kans dat een gerecht voor het budget beschikbaar is.
+
+### Zelf narekenen
+
+Bewaar [vergelijk.py](vergelijk.py) met de map [data](data/) ernaast. Het script gebruikt alleen Python 3.9 of nieuwer, leest lokaal [bestelbudget.csv](data/bestelbudget.csv) en vergelijkt de breuken vóór afronding. Een gelijke stand telt niet als wissel.
+
+```sh
+python3 vergelijk.py Amsterdam Rotterdam
+python3 vergelijk.py "Den Haag" Utrecht --csv > vergelijking.csv
+python3 vergelijk.py --wissels
+```
+
+De laatste opdracht toont eerst de plaats met het grotere aandeel bij € 10, daarna de plaats met het grotere aandeel bij € 15. Met `--wissels --csv` krijg je alle wissels als puntkomma-gescheiden tabel. [Vergelijk twee plaatsen in je browser](https://brightkitchen.nl/pos/dark-kitchen/#vergelijk-amsterdam-met-rotterdam-1000) om de onderliggende aantallen te bekijken en een grafiek te delen.
+
 ## Wat verandert er bij € 2,50 meer?
 
 | Plaats | Vermeldingen | Minimum t/m € 12,50 | Minimum t/m € 15 | Verschil |
@@ -108,6 +133,15 @@ Zoek op de inkooppagina eerst je leverancier. Je ziet per webshop of je moet inl
 Voor 24 pizza’s met 125 gram mozzarella heb je 3 kg nodig. Eén grote en één kleine zak kosten in ons [rekenvoorbeeld voor de pizzeria](https://bright-kitchen-team.github.io/bright-pos/#kiloprijs) samen € 21,50. Voor 40 pizza’s zijn twee grote zakken voordeliger.
 
 [Vergelijk je eigen verpakkingen per kilo, liter of stuk](https://brightkitchen.nl/pos/prijs-per-kilo-berekenen/). Je kunt de aantallen daarna in je eigen inkooplijst overnemen.
+
+## Oefen de dienst met je team
+
+[Open vier oefenbonnen](https://bright-kitchen-team.github.io/bright-pos/oefenbonnen/) of [druk het werkblad af (pdf)](https://bright-kitchen-team.github.io/bright-pos/oefenbonnen/oefenbonnen.pdf). De een leest voor, de ander beslist. Je kunt de uitkomst meteen controleren in de demo, zonder een echte bestelling te plaatsen.
+
+- Haalt de gast met twee porties friet en mayonaise het minimum op de [bestelsite van de snackbar](https://brightkitchen.nl/pos/eigen-bestelsite/#proefbestelling-snackbar)?
+- Welke van de [twee pizzabonnen](https://brightkitchen.nl/pos/kassasysteem-pizzeria/#balie) is al betaald?
+- Kun je de [twee bezorgritten combineren](https://brightkitchen.nl/pos/bezorgsoftware/#ritten-combineren) zonder dat je te laat komt?
+- Wie ontvangt de bijdrage van de gast? [Vergelijk de kosten van Sitedish en Bright POS voor een week](https://brightkitchen.nl/pos/sitedish-alternatief/#maandkosten).
 
 ## Zelf een bezorgdienst opzetten
 
