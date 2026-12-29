@@ -96,6 +96,34 @@
     .en a{color:#7dd3fc}
     footer{padding-block:30px}
     @media(max-width:590px){body{font-size:17px}.check{padding:18px 0;background:transparent;border-inline:0;border-radius:0}.steps>li{grid-template-columns:30px 1fr}.steps li p,.steps li a{margin-left:0}label{gap:9px;font-size:19px}}
+    #betaalweek{display:grid;grid-template-columns: minmax(0,9fr) minmax(0,11fr);gap:clamp(20px,3vw,34px);align-items:start;
+      border-bottom:1px solid #ccdce8;margin-bottom:32px;padding:4px 0 32px;font-size:17px;line-height:1.55;scroll-margin-top:16px}
+    #betaalweek :is(p,ol){margin:12px 0}
+    #betaalweek h3{margin-top:7px;font-size:1.6rem;line-height:1.15;text-wrap:balance}
+    .settle-problem{background:#e2f5fb;border-radius:20px;padding:clamp(15px,2.4vw,27px);min-width:0}
+    .settle-problem>small{font-weight:770;color:#045479}
+    #betaalweek dl{margin:18px 0;background:#fff;border-radius:12px;padding:3px 14px;font-size:1rem}
+    #betaalweek dl div{display:grid;grid-template-columns:1fr auto;gap:12px;padding-block:12px}
+    #betaalweek dl div+div{border-top:1px dashed #9ab7c8}
+    #betaalweek dd{margin:0;font-weight:740;font-variant-numeric:tabular-nums;white-space:nowrap}
+    #betaalweek :is(dt small,.settle-answer small){display:block;font-size:.92rem;color:#39556e;line-height:1.45}
+    #betaalweek .settle-answer{min-width:0}
+    #betaalweek h4{margin:20px 0 8px;font-size:1.17rem}
+    #betaalweek summary{cursor:pointer;padding:12px 0;font-weight:730;color:#035577}
+    #betaalweek summary:hover{text-decoration:underline}
+    #betaalweek details{border-block:1px solid #bdd0df}
+    #betaalweek ol{padding-left:1.35em}
+    #betaalweek li{margin-top:8px}
+    .settle-choices{display:flex;flex-wrap:wrap;gap:9px}
+    .settle-choices button{flex:1 1 98px;min-height:48px;padding:8px 6px;cursor:pointer;background:#fff;border:1px solid #4f839d;
+      border-radius:9px;color:#084462;font:inherit;font-weight:730;font-variant-numeric:tabular-nums}
+    .settle-choices button:hover{background:#d6f2fa}
+    .settle-choices button[aria-pressed=true]{background:#054663;color:white}
+    #weekantwoord{border-radius:8px;background:#e8eff5;padding:13px;font-size:1rem}
+    #weekantwoord.settled{background:#d9f6e8;color:#084a32}
+    #weekantwoord.retry{background:#fff0d6;color:#633500}
+    @media(max-width:800px){#betaalweek{grid-template-columns:minmax(0,1fr);gap:14px}}
+    @media(max-width:380px){#betaalweek dl div{grid-template-columns:1fr;gap:3px}.settle-choices button{flex-basis:100%}}
     @media print{
       body{color:#111;background:white;font-size:11pt}nav,.intro nav,.en,footer,.follow,.basket,.check small{display:none}
       main,header,.intro,.check{padding:0}h1{font-size:22pt;max-width:none}h2{font-size:16pt}label{font-size:12pt}.steps>li{break-inside:avoid;padding:10px 0}
@@ -286,6 +314,44 @@ TakeAware:
           <p>Je ziet nu twee pakken van 50 pizzadozen. Bij QSTA staan nog steeds twee zakken mozzarella en één fles tomatensaus. De verpakkingen zijn voorbeelden. De oefening plaatst geen bestelling.</p>
         </details>
       </aside>
+      <section id="betaalweek" aria-labelledby="betaalvraag">
+        <div class="settle-problem">
+          <small>Rekenproef · 7 dagen</small>
+          <h3 id="betaalvraag">Klopt je uitbetaling van Sitedish?</h3>
+          <p>Je restaurant heeft 37 online betalingen via iDEAL of Wero. Je gasten rekenden samen € 980,50 af. Hoeveel verwacht je op je bankrekening?</p>
+          <dl>
+            <div><dt>Betaald door de gasten</dt><dd>€ 980,50</dd></div>
+            <div><dt>Daarvan naar Sitedish<small>37 × € 0,50 servicekosten</small></dt><dd>€ 18,50</dd></div>
+            <div><dt>Inhouding op de specificatie<small>Inclusief btw in dit voorbeeld</small></dt><dd>€ 21,90</dd></div>
+          </dl>
+          <p>Voorbeeld van zondag t/m zaterdag. Alle orders zijn betaald. Er zijn geen fooien, terugbetalingen of andere verrekeningen.</p>
+          <a href="data/betaalweek.csv" download>Download de 7 dagtotalen (CSV)</a>
+        </div>
+        <div class="settle-answer">
+          <div class="settle-quiz" hidden>
+            <p id="kies-bedrag"><strong>Welke bijschrijving klopt?</strong></p>
+            <div class="settle-choices" role="group" aria-labelledby="kies-bedrag">
+              <button type="button" aria-pressed="false" data-bank="92160">€ 921,60</button>
+              <button type="button" aria-pressed="false" data-bank="94010">€ 940,10</button>
+              <button type="button" aria-pressed="false" data-bank="95860">€ 958,60</button>
+            </div>
+            <p role="status" id="weekantwoord" aria-atomic="true">Kies een bedrag om je berekening te controleren.</p>
+          </div>
+          <details>
+            <summary>Bekijk de berekening</summary>
+            <p>Van de € 980,50 hoort € 18,50 bij Sitedish. Je houdt € 962 over vóór de eigen kosten van je restaurant. Na de inhouding van € 21,90 is de bijschrijving <strong>€ 940,10</strong>.</p>
+            <p>De € 21,90 is een fictieve regel op de specificatie. Gebruik bij je eigen controle de werkelijke inhouding met btw. Trek je transactiekosten niet nog eens af als ze daarin zitten.</p>
+          </details>
+          <h4>Controleer je eigen betaalweek</h4>
+          <ol>
+            <li>Kies in Mijn Sitedish bij <strong>Bestellingen → Online betalingen</strong> de juiste week. Open de <a href="https://intercom.help/sitedish-us/nl/articles/10907092-online-betalingen">specificatie van de uitbetaling</a>.</li>
+            <li>Begin je met de orderomzet zonder <a href="https://intercom.help/sitedish-us/nl/articles/18557086-servicekosten-per-1-december-veelgestelde-vragen">servicekosten</a>? Dan zit de bijdrage van de gast er al buiten.</li>
+            <li>Vergelijk de uitbetaling met je bank. Controleer bij een verschil eerst de periode, annuleringen en andere correcties.</li>
+          </ol>
+          <p><a href="https://brightkitchen.nl/pos/sitedish-alternatief/#maandkosten">Bereken je kosten voor 7 dagen</a> of <a href="https://brightkitchen.nl/pos/restaurant-kassa-kiezen/#kassakosten-excel">vergelijk drie offertes in Excel</a>.</p>
+          <small>Oefencijfers van Bright Kitchen, de maker van Bright POS. De kostenvergelijking gaat over tarieven. Die voorspelt je bankstorting niet.</small>
+        </div>
+      </section>
       <div class="grid">
         <article><h3>Controleer je kosten</h3><p>Bekijk de bedragen op je Thuisbezorgd-factuur. Het eerste overzicht is gratis. Voor downloads heb je een Bright POS-account nodig.</p><a href="https://brightkitchen.nl/pos/thuisbezorgd-factuur-naar-excel/">Bekijk je weekfactuur</a></article>
         <article><h3>Is één gerecht genoeg?</h3><p>Pak een veelbesteld gerecht. Haalt een gast daarmee je bestelminimum? <a href="https://brightkitchen.nl/pos/bezorgkosten-vergelijken/">Vergelijk je tarieven</a> met de cijfers voor jouw plaats.</p><a href="https://brightkitchen.nl/rapport/#bezorgcijfers">Kies je plaats en download de cijfers (pdf)</a></article>
@@ -299,6 +365,25 @@ TakeAware:
     </section>
   </main>
   <footer><span>Bright Kitchen</span><nav aria-label="Meer informatie"><a href="https://brightkitchen.nl/pos/tools/">Alle gratis tools</a><a href="https://brightkitchen.nl/">Over de bezorgmerken</a></nav></footer>
+  <script>
+    (()=>{
+      const quiz=document.querySelector('#betaalweek .settle-quiz');
+      const amounts=quiz.querySelectorAll('button[data-bank]');
+      const feedback=document.getElementById('weekantwoord');
+      const explanations={
+        '92160':'Je trekt de € 18,50 twee keer af. Ga terug naar het bedrag dat de gasten betaalden en trek elke post één keer af.',
+        '94010':'Dit klopt. Van de € 980,50 gaat € 18,50 naar Sitedish. Na de inhouding van € 21,90 blijft € 940,10 over.',
+        '95860':'Je telt de servicekosten nog mee als omzet voor je restaurant. Die € 18,50 gaat naar Sitedish.'
+      };
+      for(const button of amounts)button.addEventListener('click',()=>{
+        for(const entry of amounts)entry.setAttribute('aria-pressed',String(button===entry));
+        const answer=button.dataset.bank;
+        feedback.textContent=explanations[answer];
+        feedback.className=answer==='94010'?'settled':'retry';
+      });
+      quiz.hidden=false;
+    })();
+  </script>
   <script>
     (() => {
       const byId = id => document.getElementById(id);

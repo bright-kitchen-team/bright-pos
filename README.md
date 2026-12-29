@@ -143,6 +143,20 @@ Voor 24 pizza’s met 125 gram mozzarella heb je 3 kg nodig. Eén grote en één
 - Kun je de [twee bezorgritten combineren](https://brightkitchen.nl/pos/bezorgsoftware/#ritten-combineren) zonder dat je te laat komt?
 - Wie ontvangt de bijdrage van de gast? [Vergelijk de kosten van Sitedish en Bright POS voor een week](https://brightkitchen.nl/pos/sitedish-alternatief/#maandkosten).
 
+## Controleer de uitbetaling van je eerste week
+
+[Oefen een betaalweek met 37 orders](https://bright-kitchen-team.github.io/bright-pos/#betaalweek). De oefening gebruikt fictieve gegevens van zondag tot en met zaterdag. Alle gasten betalen online via iDEAL of Wero. Je hoeft geen omzet of bankgegevens te delen.
+
+Open [de zeven dagtotalen](data/betaalweek.csv) en tel de laatste drie kolommen op. De eerste is de omzet van het restaurant vóór inhoudingen, de tweede de servicekosten van Sitedish en de derde wat gasten afrekenden. Met de fictieve inhouding van € 21,90 inclusief btw komt de bankstorting uit op € 940,10. Begin je bij de restaurantomzet van € 962? De bijdragen van de gasten aan Sitedish zijn er dan al uit.
+
+Je kunt de som ook lokaal controleren met Python 3 zonder extra pakketten.
+
+```sh
+python3 betaalweek.py
+```
+
+Gebruik bij een echte controle de [specificatie van Sitedish](https://intercom.help/sitedish-us/nl/articles/10907092-online-betalingen) van die week. Met het [gratis rekenblad voor kassaoffertes](https://brightkitchen.nl/pos/restaurant-kassa-kiezen/#kassakosten-excel) zie je ook wat er verandert als je gast bij een andere aanbieder hetzelfde bedrag blijft afrekenen.
+
 ## Zelf een bezorgdienst opzetten
 
 Bereken [wat je per gerecht overhoudt bij afhalen, zelf bezorgen en platformbezorging](https://brightkitchen.nl/pos/foodcost-berekenen/). Gebruik daarna de [afdrukbare checklist voor je eerste bezorgdienst](https://bright-kitchen-team.github.io/bright-pos/) of [probeer de Bright POS-demo](https://brightkitchen.nl/pos/#demo) zonder installatie.
