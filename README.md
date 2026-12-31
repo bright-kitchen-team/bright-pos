@@ -157,6 +157,22 @@ python3 betaalweek.py
 
 Gebruik bij een echte controle de [specificatie van Sitedish](https://intercom.help/sitedish-us/nl/articles/10907092-online-betalingen) van die week. Met het [gratis rekenblad voor kassaoffertes](https://brightkitchen.nl/pos/restaurant-kassa-kiezen/#kassakosten-excel) zie je ook wat er verandert als je gast bij een andere aanbieder hetzelfde bedrag blijft afrekenen.
 
+## Wat hield je restaurant over aan TopRank?
+
+[Vergelijk drie weken met fictieve orders](https://bright-kitchen-team.github.io/bright-pos/toprank/) of [download het rekenblad voor Excel](https://bright-kitchen-team.github.io/bright-pos/toprank/TopRank-weekvergelijking.xlsx). Vul één actieweek en twee weken zonder promotie in. Tel bestellingen via Thuisbezorgd én je eigen kanalen, steeds op dezelfde dagen en uren.
+
+| Tijdens de gekozen uren | Week 1 | Week 2 | Met TopRank |
+|:--|--:|--:|--:|
+| Via Thuisbezorgd | 76 | 84 | 100 |
+| Via de eigen site en telefoon | 30 | 34 | 28 |
+| Totaal | 106 | 118 | 128 |
+
+De actieweek telt 20 extra platformorders ten opzichte van het gemiddelde van de twee eerdere weken. De eigen site en telefoon tellen er samen vier minder. Bij €5 marge via Thuisbezorgd en €6 via de eigen kanalen is dat €100 erbij en €24 eraf. Trek je de fictieve €89 voor TopRank af, dan houd je **€13 minder** over. Alle bedragen zijn excl. btw.
+
+Vergeleken met alleen de eerste week houd je €19 meer over, met alleen de tweede €45 minder. Ook het weer of de openingstijden kunnen verschil maken. Met die aantallen kun je geen bestelling aan een campagne toeschrijven.
+
+Gebruik dit voorbeeld voor campagnes met een [vergoeding per order](https://s3.eu-west-1.amazonaws.com/toprank-notifications/toprank/terms-and-conditions/nl.pdf). [Lees je eigen factuur uit](https://brightkitchen.nl/pos/thuisbezorgd-factuur-naar-excel/) en [bereken welk bod je terugverdient](https://brightkitchen.nl/pos/thuisbezorgd-commissie-berekenen/#toprank).
+
 ## Zelf een bezorgdienst opzetten
 
 Bereken [wat je per gerecht overhoudt bij afhalen, zelf bezorgen en platformbezorging](https://brightkitchen.nl/pos/foodcost-berekenen/). Gebruik daarna de [afdrukbare checklist voor je eerste bezorgdienst](https://bright-kitchen-team.github.io/bright-pos/) of [probeer de Bright POS-demo](https://brightkitchen.nl/pos/#demo) zonder installatie.
