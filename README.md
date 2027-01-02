@@ -157,6 +157,30 @@ python3 betaalweek.py
 
 Gebruik bij een echte controle de [specificatie van Sitedish](https://intercom.help/sitedish-us/nl/articles/10907092-online-betalingen) van die week. Met het [gratis rekenblad voor kassaoffertes](https://brightkitchen.nl/pos/restaurant-kassa-kiezen/#kassakosten-excel) zie je ook wat er verandert als je gast bij een andere aanbieder hetzelfde bedrag blijft afrekenen.
 
+## Wat blijft er over van een afhaalbon van € 20,50?
+
+Wil je de prijs voor je gasten gelijk houden als je van kassa wisselt? Vergelijk het bedrag in het laatste betaalscherm. Het verschil tussen twee menuprijzen vertelt maar een deel van het verhaal.
+
+| Per afhaalorder op je eigen bestelsite | Sitedish | Bright POS, zelfde eindprijs | Bright POS, zelfde menuprijs |
+|---|---:|---:|---:|
+| Gerechten | € 20,00 | € 19,91 | € 20,00 |
+| Servicekosten gast | € 0,50 | € 0,59 | € 0,59 |
+| **Gast betaalt** | **€ 20,50** | **€ 20,50** | **€ 20,59** |
+| Servicekosten naar Sitedish | − € 0,50 | € 0,00 | € 0,00 |
+| Transactie Sitedish of site Bright Kitchen | − € 0,30 | − € 0,29 | − € 0,29 |
+| Mollie bij Bright POS | € 0,00 | − € 0,32 | − € 0,32 |
+| **Voor je restaurant vóór vaste en andere kosten** | **€ 19,70** | **€ 19,89** | **€ 19,98** |
+
+Bij Sitedish gaat € 0,50 per transactie naar Sitedish. Bij Bright POS ontvangt het restaurant € 0,59. Reken met één geslaagde iDEAL- of Wero-betaling per bestelling, één vestiging en 30 dagen.
+
+- **Dezelfde menuprijs.** Je betaalt bij Bright POS € 0,29 plus € 0,32 en ontvangt € 0,59. Dat kost je € 0,02 per order. Bij 500 orders is dat € 10. De gasten betalen samen € 45 extra.
+- **Dezelfde eindprijs.** Verlaag het totaal van de gerechten met € 0,09. Je levert dan zelf die € 45 aan menuomzet in. Samen met de € 10 is dat € 55. Bij Sitedish betaal je € 30 abonnement en € 150 transactiekosten.
+- **Wat mag de overstap kosten?** Bij dezelfde eindprijs is het verschil € 125. Loopt het Sitedish-abonnement door, dan is er € 95 ruimte. Met bijvoorbeeld € 130 extra aan apparatuur in deze 30 dagen is Sitedish dus € 5 of € 35 goedkoper.
+
+[Wissel tussen 100, 500 en 1.000 afhaalorders](https://bright-kitchen-team.github.io/bright-pos/#gelijke-eindprijs) of open [alle twaalf uitkomsten in CSV](data/afhaalbonnen.csv). Alle bedragen in het bestand zijn hele eurocenten. Met `python3 afhaalbonnen.py` controleer je de twaalf regels zonder extra pakketten. Je kunt ook [je eigen betaalafspraak en overige kosten invullen](https://brightkitchen.nl/pos/sitedish-alternatief/#maandkosten).
+
+Dit rekenvoorbeeld is van Bright Kitchen, de maker van Bright POS. De kassakern is gratis. We vergelijken gepubliceerde tarieven vóór btw-verrekening. Andere diensten, terugbetalingen, kortingen, bezorgplatforms en apparatuur vallen buiten de bedragen per bon. Stem de btw-basis en betaalmethoden af op je eigen contract. Bronnen gecontroleerd op 2 januari 2027 zijn [Sitedish](https://www.sitedish.nl/oplossingen/alternatief-voor-thuisbezorgd/), [de servicekosten van Sitedish](https://intercom.help/sitedish-us/nl/articles/18557086-servicekosten-per-1-december-veelgestelde-vragen), [Bright POS](https://brightkitchen.nl/pos/kosten-berekenen/) en [Mollie](https://www.mollie.com/nl/pricing).
+
 ## Wat hield je restaurant over aan TopRank?
 
 [Vergelijk drie weken met fictieve orders](https://bright-kitchen-team.github.io/bright-pos/toprank/) of [download het rekenblad voor Excel](https://bright-kitchen-team.github.io/bright-pos/toprank/TopRank-weekvergelijking.xlsx). Vul één actieweek en twee weken zonder promotie in. Tel bestellingen via Thuisbezorgd én je eigen kanalen, steeds op dezelfde dagen en uren.

@@ -124,6 +124,32 @@
     #weekantwoord.retry{background:#fff0d6;color:#633500}
     @media(max-width:800px){#betaalweek{grid-template-columns:minmax(0,1fr);gap:14px}}
     @media(max-width:380px){#betaalweek dl div{grid-template-columns:1fr;gap:3px}.settle-choices button{flex-basis:100%}}
+    #gelijke-eindprijs{margin-bottom:32px;padding-bottom:32px;border-bottom:1px solid #ccdce8;font-size:17px;line-height:1.55;scroll-margin-top:16px}
+    #gelijke-eindprijs h3{margin:8px 0 14px;font-size:clamp(1.6rem,3vw,2.1rem);text-wrap:balance}
+    .two-slips{--blue:#035577;--line:#c3d6e5;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .two-slips article{padding:clamp(15px,2.5vw,25px);background:white;border:1px solid var(--line);border-radius:16px}
+    .two-slips h4{font-size:1.3rem;letter-spacing:-.03em;margin:0 0 14px}
+    .two-slips dl,.two-slips dd{margin:0}
+    .two-slips dl div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:4px 0}
+    .two-slips dd{font-weight:680;white-space:nowrap;font-variant-numeric:tabular-nums}
+    .two-slips .total{border-top:1px dashed #91a9bc;margin-top:8px;padding:10px 0;font-weight:780}
+    .two-slips small,.two-slips dt span{display:block;color:#40586b;font-size:.94rem}
+    .two-slips label{display:flex;align-items:center;gap:10px;cursor:pointer;min-height:44px}
+    .two-slips input{width:20px;height:20px;flex-shrink:0;margin:0;accent-color:var(--blue)}
+    .two-slips fieldset{margin:0;padding:0;min-width:0;border:0}
+    .two-slips legend{padding:0;font-weight:740;margin-bottom:4px}
+    .two-slips .quantities{display:flex;gap:4px 22px;flex-wrap:wrap}
+    .two-slips .choices,.two-slips .answer{align-self:stretch;border-radius:16px;padding:clamp(15px,2.5vw,25px)}
+    .two-slips .choices{background:#e2f5fb}
+    .two-slips .choices fieldset+fieldset,.two-slips .keep-plan{border-top:1px solid #abc8db;margin-top:10px;padding-top:10px}
+    .two-slips .answer{color:white;background:#12243c}
+    .two-slips .answer b{display:block;color:#83ebff;font-size:clamp(2rem,4vw,2.8rem);letter-spacing:-.03em;line-height:1.22}
+    .two-slips .answer p{margin:0}
+    .two-slips .answer p+p{margin-top:12px}
+    #gelijke-eindprijs summary{cursor:pointer;color:#035577;font-weight:680;padding-block:12px}
+    #gelijke-eindprijs nav a{display:inline-flex;align-items:center;min-height:44px}
+    @media(max-width:820px){.two-slips{grid-template-columns:minmax(0,1fr)}}
+    @media(max-width:380px){.two-slips dl div{gap:4px 9px}.two-slips dt span{font-size:.87rem}}
     @media print{
       body{color:#111;background:white;font-size:11pt}nav,.intro nav,.en,footer,.follow,.basket,.check small{display:none}
       main,header,.intro,.check{padding:0}h1{font-size:22pt;max-width:none}h2{font-size:16pt}label{font-size:12pt}.steps>li{break-inside:avoid;padding:10px 0}
@@ -149,6 +175,7 @@
           <label><input type="checkbox">Klopt de prijs met de extra optie?</label>
           <p>Tel de verpakking, extra ingrediënten en kosten van het verkoopkanaal mee. Controleer of de toeslag ook in het winkelmandje verschijnt.</p>
           <a href="https://brightkitchen.nl/pos/menuprijs-berekenen/">Bereken je menuprijs</a>
+          <a href="#gelijke-eindprijs">Vergelijk twee afhaalbonnen van € 20,50</a>
         </div></li>
         <li><span class="n" aria-hidden="true">02</span><div>
           <label><input type="checkbox">Kan de keuken de bon in één keer lezen?</label>
@@ -352,6 +379,65 @@ TakeAware:
           <small>Oefencijfers van Bright Kitchen, de maker van Bright POS. De kostenvergelijking gaat over tarieven. Die voorspelt je bankstorting niet.</small>
         </div>
       </section>
+      <section id="gelijke-eindprijs" aria-labelledby="bonvraag">
+        <span class="meta">Twee afhaalbonnen · één vestiging</span>
+        <h3 id="bonvraag">Wat houd je over als je gast bij Sitedish en Bright POS evenveel betaalt?</h3>
+        <p><span id="bon-verhaal">Bij een eindprijs van € 20,50 blijft van één afhaalorder € 19,70 over bij Sitedish en € 19,89 bij Bright POS.</span> Dit is na de kosten per order, vóór het abonnement, btw-verrekening, inkoop en andere kosten. We rekenen met één geslaagde iDEAL- of Wero-betaling op je eigen bestelsite.</p>
+        <div class="two-slips">
+          <article>
+            <h4>Sitedish</h4>
+            <dl>
+              <div><dt>Gerechten</dt><dd>€ 20,00</dd></div>
+              <div><dt>Servicekosten<span>Voor Sitedish</span></dt><dd>€ 0,50</dd></div>
+              <div class="total"><dt>Gast betaalt</dt><dd>€ 20,50</dd></div>
+              <div><dt>Naar Sitedish<span>Bijdrage van de gast</span></dt><dd>− € 0,50</dd></div>
+              <div><dt>Transactiekosten</dt><dd>− € 0,30</dd></div>
+              <div class="total"><dt>Voor je restaurant</dt><dd>€ 19,70</dd></div>
+            </dl>
+            <small>Het abonnement van € 1 per dag tellen we hieronder over 30 dagen mee.</small>
+          </article>
+          <article>
+            <h4>Bright POS</h4>
+            <dl>
+              <div><dt>Gerechten</dt><dd id="bon-menu">€ 19,91</dd></div>
+              <div><dt>Servicekosten<span>Voor je restaurant</span></dt><dd>€ 0,59</dd></div>
+              <div class="total"><dt>Gast betaalt</dt><dd id="bon-total">€ 20,50</dd></div>
+              <div><dt>Bright Kitchen<span>Eigen bestelsite</span></dt><dd>− € 0,29</dd></div>
+              <div><dt>Mollie</dt><dd>− € 0,32</dd></div>
+              <div class="total"><dt>Voor je restaurant</dt><dd id="bon-net">€ 19,89</dd></div>
+            </dl>
+            <small id="bon-tip">Om je gast hetzelfde te laten betalen, verlaag je het totaal van de gerechten met € 0,09.</small>
+          </article>
+          <div class="choices" id="bon-keuze" hidden>
+            <fieldset>
+              <legend>Wat houd je gelijk?</legend>
+              <label><input type="radio" name="bonbasis" value="guest" checked>Bedrag voor de gast</label>
+              <label><input type="radio" name="bonbasis" value="menu">Prijs van de gerechten</label>
+            </fieldset>
+            <fieldset>
+              <legend>Afhaalorders in 30 dagen</legend>
+              <div class="quantities">
+                <label><input type="radio" name="bonaantal" value="100">100</label>
+                <label><input type="radio" name="bonaantal" value="500" checked>500</label>
+                <label><input type="radio" name="bonaantal" value="1000">1.000</label>
+              </div>
+            </fieldset>
+            <label class="keep-plan"><input id="bon-door" type="checkbox">Ik betaal Sitedish nog 30 dagen door</label>
+          </div>
+          <div class="answer" aria-live="polite" aria-atomic="true">
+            <p><b id="bon-delta">€ 125,00</b>ruimte voor extra kosten bij overstappen</p>
+            <p id="bon-math">500 × € 0,19 meer per order en € 30,00 minder abonnementskosten in 30 dagen. De gast betaalt bij allebei € 20,50.</p>
+            <p id="bon-caveat">Kost overstappen je € 130 extra in die 30 dagen? Dan is Sitedish in dit voorbeeld € 5,00 goedkoper.</p>
+          </div>
+        </div>
+        <details>
+          <summary>Waar komt het verschil vandaan?</summary>
+          <p>Bij 500 betaalde orders in 30 dagen en € 20 aan gerechten per bestelling rekent Sitedish € 150 aan transacties en € 30 voor het abonnement. Bij Bright POS betaal je € 145 voor de site en € 160 aan Mollie. Je restaurant ontvangt € 295 van gasten. Dan resteert € 10 aan kosten bij dezelfde menuprijs. De gasten betalen samen € 45 extra.</p>
+          <p>Verlaag je de prijs van de gerechten met € 0,09 per bestelling, dan mis je € 45 aan menuomzet. Bij dezelfde eindprijs kost Bright POS je zo € 55 tegenover € 180 bij Sitedish. Betaal je Sitedish die 30 dagen door, dan vervalt het voordeel van € 30. De kassakern van Bright POS kost € 0 per maand.</p>
+          <p>Dit rekenvoorbeeld van Bright Kitchen gebruikt de op 2 januari 2027 gecontroleerde tarieven van <a href="https://www.sitedish.nl/oplossingen/alternatief-voor-thuisbezorgd/">Sitedish</a>, de <a href="https://intercom.help/sitedish-us/nl/articles/18557086-servicekosten-per-1-december-veelgestelde-vragen">bijdrage van de gast</a>, <a href="https://brightkitchen.nl/pos/kosten-berekenen/">Bright POS</a> en <a href="https://www.mollie.com/nl/pricing">Mollie</a>. Reken voor je eigen situatie met je contract en dezelfde btw-basis. Apparatuur, bezorgplatforms, kortingen en terugbetalingen vallen buiten de voorbeelden. Het bedrag van € 130 is een fictieve overstapuitgave.</p>
+        </details>
+        <nav aria-label="Afhaalbonnen narekenen"><a href="https://brightkitchen.nl/pos/sitedish-alternatief/#maandkosten">Vul je eigen aantal en transactietarief in</a><a href="data/afhaalbonnen.csv" download>Bekijk alle 12 uitkomsten (CSV)</a></nav>
+      </section>
       <div class="grid">
         <article><h3>Wat leverde TopRank op?</h3><p><a href="https://brightkitchen.nl/pos/thuisbezorgd-factuur-naar-excel/">Lees je Thuisbezorgd-factuur uit</a> en tel de orders via je eigen site mee. Voor een export van je factuur heb je een Bright POS-account nodig.</p><a href="toprank/">Vergelijk drie weken in gratis Excel</a></article>
         <article><h3>Is één gerecht genoeg?</h3><p>Pak een veelbesteld gerecht. Haalt een gast daarmee je bestelminimum? <a href="https://brightkitchen.nl/pos/bezorgkosten-vergelijken/">Vergelijk je tarieven</a> met de cijfers voor jouw plaats.</p><a href="https://brightkitchen.nl/rapport/#bezorgcijfers">Kies je plaats en download de cijfers (pdf)</a></article>
@@ -434,6 +520,41 @@ TakeAware:
       });
       calculate(true);
       document.querySelector('.basket-fields').hidden=false;
+    })();
+  </script>
+  <script>
+    (()=>{
+      const choices=document.getElementById('bon-keuze');
+      const euro=cents=>'€ '+(cents/100).toFixed(2).replace('.',',');
+      const write=(id,value)=>{document.getElementById('bon-'+id).textContent=value};
+      const guestTip=document.getElementById('bon-tip').textContent;
+      const fixedIntro=document.getElementById('bon-verhaal').textContent;
+      function update(){
+        const fixed=choices.querySelector('input[name="bonbasis"]:checked').value==='guest';
+        const orders=Number(choices.querySelector('input[name="bonaantal"]:checked').value);
+        const plan=choices.querySelector('#bon-door').checked?0:3000;
+        const menu=2000-(fixed?59-50:0);
+        const guest=menu+59;
+        const net=guest-29-32;
+        const difference=net-(2000-30);
+        const room=orders*difference+plan;
+        const extra=13000;
+        write('verhaal',fixed?fixedIntro:'Bij € 20 aan gerechten blijft per afhaalorder € 19,70 over bij Sitedish en € 19,98 bij Bright POS.');
+        write('menu',euro(menu));
+        write('total',euro(guest));
+        write('net',euro(net));
+        write('tip',fixed?guestTip:'Met dezelfde menuprijs betaalt je gast bij Bright POS € 0,09 meer.');
+        write('delta',euro(room));
+        write('math',(orders===1000?'1.000':orders)+' × '+euro(difference)+' meer per order'+
+          (plan?' en € 30,00 minder abonnementskosten in 30 dagen.':' in 30 dagen. Het abonnement loopt door.')+
+          (fixed?' De gast betaalt bij allebei € 20,50.':' De gast betaalt bij Bright POS € 20,59 en bij Sitedish € 20,50.'));
+        write('caveat','Kost overstappen je € 130 extra in die 30 dagen? '+
+          (room===extra?'Dan zijn de kosten gelijk.':'Dan is '+(room>extra?'Bright POS':'Sitedish')+' in dit voorbeeld '+euro(Math.abs(room-extra))+' goedkoper.'));
+      }
+      choices.addEventListener('change',update);
+      window.addEventListener('pageshow',update);
+      update();
+      choices.hidden=false;
     })();
   </script>
 </body>
